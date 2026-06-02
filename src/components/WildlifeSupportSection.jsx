@@ -30,8 +30,7 @@ export default function WildlifeSupportSection() {
           <div className="group relative overflow-hidden rounded-[32px] border border-green-200 bg-white shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
             <div className="relative aspect-[16/10]">
               <iframe
-                width="560"
-                height="315"
+                className="absolute inset-0 h-full w-full"
                 src="https://www.youtube.com/embed/WWjIg0cCKj8?si=BFIjHnJuPAVsdS3a"
                 title="YouTube video player"
                 frameborder="0"

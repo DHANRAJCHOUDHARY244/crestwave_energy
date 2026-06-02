@@ -71,7 +71,8 @@ export function WhyChooseUs() {
             className="relative"
           >
             <Image
-              src="/home_page_1.jpg"
+              src="/aussie_img.jpg"
+              // src="/home_page_1.jpg"
               alt="Sustainable energy for a better future"
               width={800}
               height={600}

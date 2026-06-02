@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { Phone, Mail } from 'lucide-react'
 import { navLinks, phone } from '@/data/nav'
 
 const footerLinks = {
@@ -35,28 +36,28 @@ export default function Footer() {
                 alt="Aussieenergreen"
                 width={240}
                 height={30}
-                // className="h-8 w-auto"
-                // fill
               />
             </Link>
             <p className="text-sm text-gray-500 max-w-xs leading-relaxed mb-6">
               Premium solar and energy-efficient solutions across Victoria.
               Switch to solar, stay powered.
             </p>
-            <a
-              href={`tel:${phone}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors"
-            >
-              <span>📞</span>
-              {phone}
-            </a>
-            <a
-              href="mailto:info@aussieenergreen.com.au"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors mt-3"
-            >
-              <span>📧</span>
-              info@aussieenergreen.com.au
-            </a>
+            <div className="flex items-center gap-4">
+              <a
+                href={`tel:${phone}`}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors"
+              >
+                <Phone size={16} />
+                {phone}
+              </a>
+              <a
+                href="mailto:info@aussieenergreen.com.au"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors"
+              >
+                <Mail size={16} />
+                info@aussieenergreen.com.au
+              </a>
+            </div>
             <div className="flex items-center gap-4 mt-4">
               <a
                 href="https://www.facebook.com/aussieenergreen/"
@@ -119,10 +120,12 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-green-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-400">
-            &copy; {new Date().getFullYear()} Aussieenergreen. All rights
-            reserved.
-          </p>
+          <div className="text-xs text-gray-400 text-center sm:text-left">
+            <p>
+              &copy; {new Date().getFullYear()} Aussieenergreen. All rights
+              reserved.
+            </p>
+          </div>
           <div className="flex items-center gap-6">
             {navLinks
               .filter((l) => l.href)
@@ -136,6 +139,9 @@ export default function Footer() {
                 </Link>
               ))}
           </div>
+        </div>
+        <div className="flex items-center justify-center text-xs text-gray-400 text-cente mt-6">
+          <p>Powered by Crestwave Digital Pty Ltd</p>
         </div>
       </div>
     </footer>
