@@ -1,0 +1,32 @@
+export const solarPackages = [
+  {
+    name: "Starter",
+    size: "6.6kW",
+    panels: "15 x 440W",
+    totalPower: "6600W",
+    panelType: "Tier 1 Solar Panels",
+    inverter: "5kW Smart WiFi Inverter",
+    price: "$4,990",
+    popular: false,
+  },
+  {
+    name: "Family",
+    size: "10.12kW",
+    panels: "23 x 440W",
+    totalPower: "10120W",
+    panelType: "Tier 1 Solar Panels",
+    inverter: "8.5kW Smart WiFi Inverter",
+    price: "$7,490",
+    popular: true,
+  },
+  {
+    name: "Premium",
+    size: "13.2kW",
+    panels: "30 x 440W",
+    totalPower: "13200W",
+    panelType: "Tier 1 Solar Panels",
+    inverter: "10kW Smart WiFi Inverter",
+    price: "$9,990",
+    popular: false,
+  },
+];
