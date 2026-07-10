@@ -2,13 +2,14 @@
 
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const slides = [
-  'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&h=900&fit=crop',
-  'https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=1600&h=900&fit=crop',
-  'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1600&h=900&fit=crop',
-  'https://images.unsplash.com/photo-1624397640148-949b1732bb0a?w=1600&h=900&fit=crop',
+  '/Logo_Blue/main_banner1.jpg',
+  '/Logo_Blue/main_banner2.jpg',
+  '/Logo_Blue/main_banner3.jpg',
+  '/Logo_Blue/main_banner4.jpg',
 ]
 
 const fadeUp = {
@@ -39,22 +40,29 @@ export default function Hero() {
       {/* Slides Section — 60vh, full width */}
       <div className="relative w-full h-[60vh] overflow-hidden">
         <AnimatePresence mode="wait">
-          <motion.img
+          <motion.div
             key={current}
-            src={slides[current]}
-            alt=""
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.8 }}
-            className="absolute inset-0 w-full h-full object-cover"
-          />
+            className="absolute inset-0"
+          >
+            <Image
+              src={slides[current]}
+              alt="CrestWave Energy solar installation"
+              fill
+              className="object-cover"
+              priority
+              sizes="100vw"
+            />
+          </motion.div>
         </AnimatePresence>
 
         {/* Arrows */}
         <button
           onClick={prev}
-          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/80 hover:bg-white shadow-lg flex items-center justify-center transition-all duration-200 group"
+          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#101A28]/90 hover:bg-[#101A28] shadow-lg flex items-center justify-center transition-all duration-200 group"
           aria-label="Previous slide"
         >
           <svg
@@ -65,14 +73,14 @@ export default function Hero() {
             stroke="currentColor"
             strokeWidth="2"
             strokeLinecap="round"
-            className="text-gray-700 group-hover:text-green-600 transition-colors"
+            className="text-[#B8C4D4] group-hover:text-[#00C8F8] transition-colors"
           >
             <path d="m15 18-6-6 6-6" />
           </svg>
         </button>
         <button
           onClick={next}
-          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/80 hover:bg-white shadow-lg flex items-center justify-center transition-all duration-200 group"
+          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#101A28]/90 hover:bg-[#101A28] shadow-lg flex items-center justify-center transition-all duration-200 group"
           aria-label="Next slide"
         >
           <svg
@@ -83,7 +91,7 @@ export default function Hero() {
             stroke="currentColor"
             strokeWidth="2"
             strokeLinecap="round"
-            className="text-gray-700 group-hover:text-green-600 transition-colors"
+            className="text-[#B8C4D4] group-hover:text-[#00C8F8] transition-colors"
           >
             <path d="m9 18 6-6-6-6" />
           </svg>
@@ -97,7 +105,7 @@ export default function Hero() {
               onClick={() => setCurrent(i)}
               className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
                 i === current
-                  ? 'bg-green-500 w-6'
+                  ? 'bg-[#101A28] w-6'
                   : 'bg-white/70 hover:bg-white'
               }`}
               aria-label={`Go to slide ${i + 1}`}
@@ -112,7 +120,7 @@ export default function Hero() {
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-500/10 border border-green-500/20 text-green-700 text-sm font-medium mb-8"
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00C8F8]/10 border border-[#00C8F8]/20 text-[#00C8F8] text-sm font-medium mb-8"
         >
           <span>⚡</span>
           SWITCH TO SOLAR, STAY POWERED
@@ -123,7 +131,7 @@ export default function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.1}
-          className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-gray-900 max-w-5xl mx-auto leading-[1.1]"
+          className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-white max-w-5xl mx-auto leading-[1.1]"
         >
           Generate, store, and use your own energy anytime you need it
         </motion.h1>
@@ -133,7 +141,7 @@ export default function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.2}
-          className="mt-6 text-lg lg:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed"
+          className="mt-6 text-lg lg:text-xl text-[#B8C4D4] max-w-2xl mx-auto leading-relaxed"
         >
           Premium solar and energy-efficient solutions for Victorian homes and
           businesses. Save thousands while protecting the planet.
@@ -148,13 +156,13 @@ export default function Hero() {
         >
           <Link
             href="/pricing"
-            className="inline-flex items-center px-8 py-3.5 text-base font-semibold rounded-full bg-[#2b8f52] text-white hover:bg-green-400 transition-all duration-200 hover:shadow-lg hover:shadow-green-500/25"
+            className="inline-flex items-center px-8 py-3.5 text-base font-semibold rounded-full bg-[#00C8F8] text-white hover:bg-[#009DD9] transition-all duration-200 hover:shadow-lg hover:shadow-[#00C8F8]/25"
           >
             Explore Systems &rarr;
           </Link>
           <Link
             href="/contact-us"
-            className="inline-flex items-center px-8 py-3.5 text-base font-semibold rounded-full border border-green-300 text-gray-900 hover:bg-green-100 transition-all duration-200"
+            className="inline-flex items-center px-8 py-3.5 text-base font-semibold rounded-full border border-[#2A3A4C] text-white hover:bg-[#00C8F8]/10 transition-all duration-200"
           >
             Calculate Savings
           </Link>
@@ -165,18 +173,18 @@ export default function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.5}
-          className="mt-16 flex items-center justify-center gap-8 text-sm text-gray-500"
+          className="mt-16 flex items-center justify-center gap-8 text-sm text-[#7E8B99]"
         >
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#2b8f52]" />
+            <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />
             CEC Approved
           </div>
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#2b8f52]" />
+            <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />
             25 Year Warranty
           </div>
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#2b8f52]" />
+            <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />
             Victoria Wide
           </div>
         </motion.div>

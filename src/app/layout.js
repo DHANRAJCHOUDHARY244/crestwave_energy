@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Aussieenergreen — Solar & Energy Solutions Victoria",
+  title: "CrestWave Energy — Solar & Energy Solutions Victoria",
   description:
-    "Switch to solar and stay powered. Aussieenergreen provides premium solar panels, battery storage, and energy-efficient air conditioning across Victoria. Save money and the planet.",
+    "Switch to solar and stay powered. CrestWave Energy provides premium solar panels, battery storage, and energy-efficient air conditioning across Victoria. Save money and the planet.",
   keywords:
-    "solar panels, solar energy, battery storage, air conditioning, energy efficient, Victoria, Melbourne, Aussieenergreen, renewable energy",
+    "solar panels, solar energy, battery storage, air conditioning, energy efficient, Victoria, Melbourne, CrestWave Energy, renewable energy",
   openGraph: {
-    title: "Aussieenergreen — Solar & Energy Solutions Victoria",
+    title: "CrestWave Energy — Solar & Energy Solutions Victoria",
     description:
       "Switch to solar and stay powered. Premium solar panels, battery storage, and energy-efficient air conditioning across Victoria.",
     type: "website",
@@ -35,7 +35,7 @@ export default function RootLayout({ children }) {
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-green-50 text-[#1a2e1d]">
+      <body className="min-h-full flex flex-col bg-[#08121E] text-white">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

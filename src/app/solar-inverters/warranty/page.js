@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { inverterWarranty } from "@/data/solar-content";
 
 export const metadata = {
-  title: `$inverterWarranty.tag — Aussieenergreen`,
+  title: `$inverterWarranty.tag — CrestWave Energy`,
   description: inverterWarranty.description,
 };
 

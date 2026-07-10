@@ -13,8 +13,8 @@ function StarRating({ rating }) {
           width="16"
           height="16"
           viewBox="0 0 24 24"
-          fill={i < rating ? '#22c55e' : 'none'}
-          stroke={i < rating ? '#22c55e' : '#4a5e50'}
+          fill={i < rating ? '#00C8F8' : 'none'}
+          stroke={i < rating ? '#00C8F8' : '#2A3A4C'}
           strokeWidth="2"
         >
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
@@ -28,16 +28,16 @@ export default function Testimonials() {
   const [active, setActive] = useState(0)
 
   return (
-    <section className="py-20 lg:py-28 bg-green-50">
+    <section className="py-20 lg:py-28 bg-[#08121E]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="text-xs font-semibold tracking-[0.2em] text-[#0a3926] uppercase">
+          <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
             Testimonials
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
             What Our Customers Say
           </h2>
-          <p className="mt-4 text-base text-gray-600 max-w-xl mx-auto">
+          <p className="mt-4 text-base text-[#B8C4D4] max-w-xl mx-auto">
             Thousands of Victorians have already made the switch. Here&apos;s
             what they have to say.
           </p>
@@ -51,21 +51,21 @@ export default function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-30px' }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="rounded-2xl border border-green-200 bg-white/50 p-6 hover:border-green-500/20 transition-all duration-300"
+              className="rounded-2xl border border-[#2A3A4C] bg-[#101A28]/80 p-6 hover:border-[#00C8F8]/20 transition-all duration-300"
             >
               <StarRating rating={t.rating} />
-              <p className="text-sm text-gray-600 leading-relaxed mb-6">
+              <p className="text-sm text-[#B8C4D4] leading-relaxed mb-6">
                 &ldquo;{t.content}&rdquo;
               </p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-green-500/20 border border-green-500/30 flex items-center justify-center text-sm font-semibold text-[#0a3926]">
+                <div className="w-10 h-10 rounded-full bg-[#101A28]/20 border border-[#00C8F8]/30 flex items-center justify-center text-sm font-semibold text-[#00C8F8]">
                   {t.avatar}
                 </div>
                 <div>
-                  <div className="text-sm font-semibold text-gray-900">
+                  <div className="text-sm font-semibold text-white">
                     {t.name}
                   </div>
-                  <div className="text-xs text-gray-500">{t.role}</div>
+                  <div className="text-xs text-[#7E8B99]">{t.role}</div>
                 </div>
               </div>
             </motion.div>

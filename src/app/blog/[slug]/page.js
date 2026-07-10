@@ -27,13 +27,13 @@ export default function BlogPostPage() {
 
   if (!post) {
     return (
-      <section className="min-h-screen flex items-center justify-center bg-[#f4f9f4]">
+      <section className="min-h-screen flex items-center justify-center bg-[#101A28]">
         <div className="text-center">
           <span className="text-5xl mb-4 block">📭</span>
-          <h1 className="text-2xl font-bold text-gray-900">Post not found</h1>
+          <h1 className="text-2xl font-bold text-white">Post not found</h1>
           <Link
             href="/blog"
-            className="mt-3 inline-block text-green-600 font-semibold hover:text-green-500"
+            className="mt-3 inline-block text-[#00C8F8] font-semibold hover:text-[#00C8F8]/100"
           >
             &larr; Back to Blog
           </Link>
@@ -51,7 +51,7 @@ export default function BlogPostPage() {
     .slice(0, 3)
 
   return (
-    <main className="bg-[#f4f9f4] min-h-screen pt-20">
+    <main className="bg-[#101A28] min-h-screen pt-20">
       {/* ── HERO: full-bleed banner image only ── */}
       <motion.div
         initial={{ opacity: 0 }}
@@ -69,16 +69,16 @@ export default function BlogPostPage() {
       {/* ── ARTICLE WRAPPER ── */}
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 pb-20">
         {/* Breadcrumb */}
-        <div className="flex items-center gap-2 text-sm text-gray-400 mt-6 mb-3">
-          <Link href="/" className="hover:text-green-600 transition-colors">
+        <div className="flex items-center gap-2 text-sm text-[#7E8B99] mt-6 mb-3">
+          <Link href="/" className="hover:text-[#00C8F8] transition-colors">
             Home
           </Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-green-600 transition-colors">
+          <Link href="/blog" className="hover:text-[#00C8F8] transition-colors">
             Blog
           </Link>
           <span>/</span>
-          <span className="text-gray-500 truncate max-w-[200px]">
+          <span className="text-[#7E8B99] truncate max-w-[200px]">
             {post.title}
           </span>
         </div>
@@ -88,7 +88,7 @@ export default function BlogPostPage() {
           {post.categories?.map((cat) => (
             <span
               key={cat}
-              className="text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-green-100 text-green-700 border border-green-200"
+              className="text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-[#00C8F8]/10 text-[#00C8F8] border border-[#2A3A4C]"
             >
               {cat}
             </span>
@@ -100,20 +100,20 @@ export default function BlogPostPage() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.1 }}
-          className="bg-white rounded-3xl shadow-2xl shadow-green-900/8 px-7 sm:px-12 py-10 sm:py-12 border border-green-100/60"
+          className="bg-[#101A28] rounded-3xl shadow-2xl shadow-black/20 px-7 sm:px-12 py-10 sm:py-12 border border-[#2A3A4C]/60"
         >
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight tracking-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight">
             {post.title}
           </h1>
 
           {/* Divider */}
-          <div className="my-6 h-px bg-gradient-to-r from-green-400 via-green-200 to-transparent" />
+          <div className="my-6 h-px bg-gradient-to-r from-[#27E1FF] via-[#00C8F8]/40 to-transparent" />
 
           {/* Meta row */}
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-500">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-[#7E8B99]">
             <div className="flex items-center gap-1.5">
               <svg
-                className="w-4 h-4 text-[#0a3926]"
+                className="w-4 h-4 text-[#00C8F8]"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -129,7 +129,7 @@ export default function BlogPostPage() {
             </div>
             <div className="flex items-center gap-1.5">
               <svg
-                className="w-4 h-4 text-[#0a3926]"
+                className="w-4 h-4 text-[#00C8F8]"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -146,7 +146,7 @@ export default function BlogPostPage() {
             {post.tags?.length > 0 && (
               <div className="flex items-center gap-1.5">
                 <svg
-                  className="w-4 h-4 text-[#0a3926]"
+                  className="w-4 h-4 text-[#00C8F8]"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -171,31 +171,31 @@ export default function BlogPostPage() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex-1 min-w-0 bg-white rounded-3xl shadow-xl shadow-green-900/6 px-7 sm:px-12 py-10 sm:py-12 border border-green-100/60"
+            className="flex-1 min-w-0 bg-[#101A28] rounded-3xl shadow-xl shadow-black/20 px-7 sm:px-12 py-10 sm:py-12 border border-[#2A3A4C]/60"
           >
             <div
               className="
                 prose prose-lg max-w-none
-                prose-headings:font-extrabold prose-headings:text-gray-900 prose-headings:tracking-tight
+                prose-headings:font-extrabold prose-headings:text-white prose-headings:tracking-tight
                 prose-h1:text-3xl prose-h1:mt-12 prose-h1:mb-5
-                prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-3 prose-h2:border-b prose-h2:border-green-100
-                prose-h3:text-xl prose-h3:text-gray-800 prose-h3:mt-8 prose-h3:mb-3
-                prose-h4:text-lg prose-h4:text-gray-800 prose-h4:mt-6 prose-h4:mb-2
-                prose-p:text-gray-600 prose-p:leading-[1.85] prose-p:mb-5
-                prose-strong:text-gray-900 prose-strong:font-semibold
-                prose-a:text-green-600 prose-a:no-underline prose-a:border-b prose-a:border-green-300 hover:prose-a:border-green-500 hover:prose-a:text-green-700
+                prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-3 prose-h2:border-b prose-h2:border-[#2A3A4C]
+                prose-h3:text-xl prose-h3:text-[#B8C4D4] prose-h3:mt-8 prose-h3:mb-3
+                prose-h4:text-lg prose-h4:text-[#B8C4D4] prose-h4:mt-6 prose-h4:mb-2
+                prose-p:text-[#B8C4D4] prose-p:leading-[1.85] prose-p:mb-5
+                prose-strong:text-white prose-strong:font-semibold
+                prose-a:text-[#00C8F8] prose-a:no-underline prose-a:border-b prose-a:border-[#2A3A4C] hover:prose-a:border-[#00C8F8] hover:prose-a:text-[#27E1FF]
                 prose-ul:my-5 prose-ul:list-none prose-ul:pl-0
-                prose-li:pl-6 prose-li:relative prose-li:text-gray-600
-                prose-li:before:content-[''] prose-li:before:absolute prose-li:before:left-0 prose-li:before:top-[0.65em] prose-li:before:w-2 prose-li:before:h-2 prose-li:before:rounded-full prose-li:before:bg-green-400
+                prose-li:pl-6 prose-li:relative prose-li:text-[#B8C4D4]
+                prose-li:before:content-[''] prose-li:before:absolute prose-li:before:left-0 prose-li:before:top-[0.65em] prose-li:before:w-2 prose-li:before:h-2 prose-li:before:rounded-full prose-li:before:bg-[#27E1FF]
                 prose-ol:my-5 prose-ol:list-decimal prose-ol:pl-6
                 prose-li:mb-2
-                prose-hr:my-10 prose-hr:border-0 prose-hr:h-px prose-hr:bg-gradient-to-r prose-hr:from-transparent prose-hr:via-green-200 prose-hr:to-transparent
+                prose-hr:my-10 prose-hr:border-0 prose-hr:h-px prose-hr:bg-gradient-to-r prose-hr:from-transparent prose-hr:via-[#00C8F8]/40 prose-hr:to-transparent
                 prose-img:rounded-2xl prose-img:my-8 prose-img:w-full prose-img:shadow-lg
-                prose-blockquote:border-l-[3px] prose-blockquote:border-green-400 prose-blockquote:pl-6 prose-blockquote:italic prose-blockquote:text-gray-600 prose-blockquote:my-8 prose-blockquote:bg-green-50 prose-blockquote:py-5 prose-blockquote:pr-6 prose-blockquote:rounded-r-2xl prose-blockquote:not-italic
-                prose-table:w-full prose-table:my-8 prose-table:border-collapse prose-table:rounded-xl prose-table:overflow-hidden prose-table:shadow-sm prose-table:border prose-table:border-green-100
-                prose-thead:bg-green-50
-                prose-th:text-left prose-th:px-4 prose-th:py-3 prose-th:font-semibold prose-th:text-gray-800 prose-th:text-xs prose-th:uppercase prose-th:tracking-wider prose-th:border-b prose-th:border-green-100
-                prose-td:px-4 prose-td:py-3 prose-td:text-gray-600 prose-td:border-b prose-td:border-green-50
+                prose-blockquote:border-l-[3px] prose-blockquote:border-[#00C8F8] prose-blockquote:pl-6 prose-blockquote:italic prose-blockquote:text-[#B8C4D4] prose-blockquote:my-8 prose-blockquote:bg-[#08121E] prose-blockquote:py-5 prose-blockquote:pr-6 prose-blockquote:rounded-r-2xl prose-blockquote:not-italic
+                prose-table:w-full prose-table:my-8 prose-table:border-collapse prose-table:rounded-xl prose-table:overflow-hidden prose-table:shadow-sm prose-table:border prose-table:border-[#2A3A4C]
+                prose-thead:bg-[#08121E]
+                prose-th:text-left prose-th:px-4 prose-th:py-3 prose-th:font-semibold prose-th:text-[#B8C4D4] prose-th:text-xs prose-th:uppercase prose-th:tracking-wider prose-th:border-b prose-th:border-[#2A3A4C]
+                prose-td:px-4 prose-td:py-3 prose-td:text-[#B8C4D4] prose-td:border-b prose-td:border-[#2A3A4C]
               "
               dangerouslySetInnerHTML={{ __html: cleanContent(post.content) }}
             />
@@ -204,8 +204,8 @@ export default function BlogPostPage() {
           {/* Sticky sidebar */}
           <aside className="hidden lg:flex flex-col gap-5 w-[220px] flex-shrink-0 sticky top-8">
             {/* Share box */}
-            <div className="bg-white rounded-2xl border border-green-100 shadow-md p-5">
-              <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">
+            <div className="bg-[#101A28] rounded-2xl border border-[#2A3A4C] shadow-md p-5">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#7E8B99] mb-4">
                 Share
               </p>
               <div className="flex flex-col gap-2">
@@ -225,7 +225,7 @@ export default function BlogPostPage() {
                 ].map(({ label, path }) => (
                   <button
                     key={label}
-                    className="flex items-center gap-3 text-sm text-gray-500 hover:text-green-600 hover:bg-green-50 transition-colors rounded-lg px-3 py-2"
+                    className="flex items-center gap-3 text-sm text-[#7E8B99] hover:text-[#00C8F8] hover:bg-[#08121E] transition-colors rounded-lg px-3 py-2"
                   >
                     <svg
                       className="w-4 h-4"
@@ -241,7 +241,7 @@ export default function BlogPostPage() {
             </div>
 
             {/* CTA card */}
-            <div className="bg-gradient-to-br from-green-500 to-green-600 rounded-2xl p-5 text-white shadow-lg shadow-green-500/30">
+            <div className="bg-gradient-to-br from-[#00C8F8] to-[#009DD9] rounded-2xl p-5 text-white shadow-lg shadow-[#00C8F8]/30">
               <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center mb-4">
                 <svg
                   className="w-5 h-5"
@@ -265,7 +265,7 @@ export default function BlogPostPage() {
               </p>
               <Link
                 href="/contact-us"
-                className="block text-center text-sm font-bold bg-white text-green-700 rounded-xl py-2.5 hover:bg-green-50 transition-colors"
+                className="block text-center text-sm font-bold bg-[#101A28] text-[#00C8F8] rounded-xl py-2.5 hover:bg-[#08121E] transition-colors"
               >
                 Get Free Quote
               </Link>
@@ -274,7 +274,7 @@ export default function BlogPostPage() {
             {/* Back link */}
             <Link
               href="/blog"
-              className="flex items-center gap-2 text-sm text-gray-400 hover:text-green-600 transition-colors px-1"
+              className="flex items-center gap-2 text-sm text-[#7E8B99] hover:text-[#00C8F8] transition-colors px-1"
             >
               <svg
                 width="14"
@@ -292,9 +292,9 @@ export default function BlogPostPage() {
         </div>
 
         {/* ── MOBILE SHARE + BACK ── */}
-        <div className="mt-8 lg:hidden bg-white rounded-3xl border border-green-100 shadow-md p-6 flex flex-col sm:flex-row items-center justify-between gap-5">
+        <div className="mt-8 lg:hidden bg-[#101A28] rounded-3xl border border-[#2A3A4C] shadow-md p-6 flex flex-col sm:flex-row items-center justify-between gap-5">
           <div className="flex items-center gap-3">
-            <span className="text-sm font-semibold text-gray-500">Share:</span>
+            <span className="text-sm font-semibold text-[#7E8B99]">Share:</span>
             {[
               {
                 label: 'Facebook',
@@ -311,7 +311,7 @@ export default function BlogPostPage() {
             ].map(({ label, path }) => (
               <button
                 key={label}
-                className="w-8 h-8 rounded-full bg-gray-100 text-gray-500 hover:bg-green-100 hover:text-green-600 transition-all flex items-center justify-center"
+                className="w-8 h-8 rounded-full bg-gray-100 text-[#7E8B99] hover:bg-[#00C8F8]/10 hover:text-[#00C8F8] transition-all flex items-center justify-center"
               >
                 <span className="sr-only">{label}</span>
                 <svg
@@ -326,7 +326,7 @@ export default function BlogPostPage() {
           </div>
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-gray-400 hover:text-green-600 transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#7E8B99] hover:text-[#00C8F8] transition-colors"
           >
             <svg
               width="15"
@@ -346,7 +346,7 @@ export default function BlogPostPage() {
         <div className="mt-6 lg:hidden">
           <Link
             href="/contact-us"
-            className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 text-base font-bold rounded-2xl bg-green-500 text-white hover:bg-green-400 transition-all shadow-lg shadow-green-500/30"
+            className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 text-base font-bold rounded-2xl bg-[#101A28] text-white hover:bg-[#009DD9] transition-all shadow-lg shadow-[#00C8F8]/30"
           >
             Get a Free Quote
             <svg
@@ -368,20 +368,20 @@ export default function BlogPostPage() {
 
       {/* ── RELATED POSTS ── */}
       {relatedPosts.length > 0 && (
-        <section className="py-20 bg-white border-t border-green-100">
+        <section className="py-20 bg-[#101A28] border-t border-[#2A3A4C]">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="flex items-end justify-between mb-10">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-green-500 mb-2">
+                <p className="text-xs font-bold uppercase tracking-widest text-[#00C8F8]/100 mb-2">
                   Keep Reading
                 </p>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
                   Related Articles
                 </h2>
               </div>
               <Link
                 href="/blog"
-                className="hidden sm:inline-flex items-center gap-1 text-sm font-semibold text-gray-400 hover:text-green-600 transition-colors"
+                className="hidden sm:inline-flex items-center gap-1 text-sm font-semibold text-[#7E8B99] hover:text-[#00C8F8] transition-colors"
               >
                 View all
                 <svg
@@ -404,7 +404,7 @@ export default function BlogPostPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: idx * 0.08 }}
                   viewport={{ once: true }}
-                  className="group bg-[#f4f9f4] rounded-2xl overflow-hidden border border-green-100 hover:border-green-300 hover:shadow-xl hover:shadow-green-900/8 transition-all duration-300"
+                  className="group bg-[#101A28] rounded-2xl overflow-hidden border border-[#2A3A4C] hover:border-[#2A3A4C] hover:shadow-xl hover:shadow-black/20 transition-all duration-300"
                 >
                   <Link href={`/blog/${relatedPost.slug}`}>
                     <div className="h-44 overflow-hidden">
@@ -418,15 +418,15 @@ export default function BlogPostPage() {
                       {relatedPost.categories?.slice(0, 1).map((cat) => (
                         <span
                           key={cat}
-                          className="text-xs font-bold uppercase tracking-wider text-green-600"
+                          className="text-xs font-bold uppercase tracking-wider text-[#00C8F8]"
                         >
                           {cat}
                         </span>
                       ))}
-                      <h3 className="mt-2 text-base font-bold text-gray-900 group-hover:text-green-600 transition-colors line-clamp-2 leading-snug">
+                      <h3 className="mt-2 text-base font-bold text-white group-hover:text-[#00C8F8] transition-colors line-clamp-2 leading-snug">
                         {relatedPost.title}
                       </h3>
-                      <p className="mt-2 text-xs text-gray-400">
+                      <p className="mt-2 text-xs text-[#7E8B99]">
                         {relatedPost.date}
                       </p>
                     </div>
@@ -439,12 +439,12 @@ export default function BlogPostPage() {
       )}
 
       {/* ── BOTTOM CTA BANNER ── */}
-      <section className="py-20 bg-[#f4f9f4]">
+      <section className="py-20 bg-[#101A28]">
         <div className="mx-auto max-w-4xl px-4">
-          <div className="relative overflow-hidden bg-gradient-to-br from-green-500 to-green-700 rounded-3xl p-10 sm:p-14 text-center shadow-2xl shadow-green-700/30">
+          <div className="relative overflow-hidden bg-gradient-to-br from-[#00C8F8] to-[#009DD9] rounded-3xl p-10 sm:p-14 text-center shadow-2xl shadow-[#00C8F8]/30">
             {/* Decorative orbs */}
             <div className="absolute -top-16 -right-16 w-64 h-64 bg-white/10 rounded-full pointer-events-none" />
-            <div className="absolute -bottom-20 -left-10 w-80 h-80 bg-green-400/20 rounded-full pointer-events-none" />
+            <div className="absolute -bottom-20 -left-10 w-80 h-80 bg-[#27E1FF]/20 rounded-full pointer-events-none" />
 
             <div className="relative z-10">
               <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-inner">
@@ -465,14 +465,14 @@ export default function BlogPostPage() {
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                 Ready to Electrify Your Home?
               </h2>
-              <p className="mt-4 text-green-100 text-lg max-w-xl mx-auto leading-relaxed">
+              <p className="mt-4 text-[#B8C4D4] text-lg max-w-xl mx-auto leading-relaxed">
                 Take the first step toward energy independence. Get a free,
                 no-obligation assessment from our solar experts.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
                   href="/contact-us"
-                  className="inline-flex items-center gap-2 px-8 py-3.5 text-base font-bold rounded-2xl bg-white text-green-700 hover:bg-green-50 transition-all shadow-lg"
+                  className="inline-flex items-center gap-2 px-8 py-3.5 text-base font-bold rounded-2xl bg-[#101A28] text-[#00C8F8] hover:bg-[#08121E] transition-all shadow-lg"
                 >
                   Get Your Free Assessment
                   <svg

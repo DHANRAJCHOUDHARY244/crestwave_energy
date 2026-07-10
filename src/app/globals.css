@@ -2,17 +2,22 @@
 @plugin "@tailwindcss/typography";
 
 @theme inline {
-  --color-green-50: #f0fdf4;
-  --color-green-100: #dcfce7;
-  --color-green-200: #bbf7d0;
-  --color-green-300: #86efac;
-  --color-green-400: #4ade80;
-  --color-green-500: #22c55e;
-  --color-green-600: #16a34a;
-  --color-green-700: #15803d;
-  --color-green-800: #166534;
-  --color-green-900: #14532d;
-  --color-green-950: #052e16;
+  /* CrestWave Energy Color Palette */
+  --color-primary: #00C8F8;
+  --color-primary-dark: #009DD9;
+  --color-accent: #27E1FF;
+  --color-dark: #08121E;
+  --color-surface: #101A28;
+  --color-surface-hover: #182536;
+  --color-border: #2A3A4C;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B8C4D4;
+  --color-text-muted: #7E8B99;
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-error: #EF4444;
+
+  /* Font */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -22,16 +27,16 @@ html {
 }
 
 body {
-  background: #f0fdf4;
-  color: #1a2e1d;
+  background: #08121E;
+  color: #FFFFFF;
   font-family: var(--font-geist-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background: rgba(34, 197, 94, 0.2);
-  color: #14532d;
+  background: rgba(0, 200, 248, 0.2);
+  color: #FFFFFF;
 }
 
 ::-webkit-scrollbar {
@@ -39,14 +44,14 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f0fdf4;
+  background: #08121E;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #86efac;
+  background: #2A3A4C;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #2b8f52;
+  background: #00C8F8;
 }

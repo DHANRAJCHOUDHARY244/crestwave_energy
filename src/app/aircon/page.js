@@ -21,10 +21,7 @@ const sections = [
       { name: 'Mitsubishi', desc: 'Cooling & Heating with One Outdoor Unit.' },
       { name: 'Panasonic', desc: 'Compact, Versatile, Efficient.' },
       { name: 'Daikin', desc: 'Individual Control, Less Energy Wasted.' },
-      {
-        name: 'Fujitsu',
-        desc: 'Whisper-quiet, energy-saving inverter technology.',
-      },
+      { name: 'Fujitsu', desc: 'Whisper-quiet, energy-saving inverter technology.' },
       { name: 'LG', desc: 'Smart ThinQ, voice control ready.' },
     ],
   },
@@ -33,16 +30,10 @@ const sections = [
     product: airconProducts[1],
     brands: [
       { name: 'Samsung', desc: 'Ducted Air Conditioning for Every Room.' },
-      {
-        name: 'Mitsubishi',
-        desc: 'Innovative Products for Australian Household.',
-      },
+      { name: 'Mitsubishi', desc: 'Innovative Products for Australian Household.' },
       { name: 'Carrier', desc: 'Reliable, Quiet & Efficient.' },
       { name: 'Daikin', desc: 'Zoned climate control, ultra-quiet operation.' },
-      {
-        name: 'ActronAir',
-        desc: 'Australian engineered for extreme conditions.',
-      },
+      { name: 'ActronAir', desc: 'Australian engineered for extreme conditions.' },
     ],
   },
   {
@@ -65,7 +56,6 @@ export default function AirconPage() {
         <video
           className="absolute inset-0 w-full h-full object-cover"
           src="/main/banner_video_c1.mp4"
-          // src="/main/banner_video.mp4"
           autoPlay
           muted
           loop
@@ -73,7 +63,7 @@ export default function AirconPage() {
         />
       </section>
 
-      <div className="bg-green-50">
+      <div className="bg-[#08121E]">
         {sections.map((section, i) => (
           <SliderSection
             key={i}
@@ -104,7 +94,7 @@ function SliderSection({ heading, product, brands }) {
     <section className="py-24 overflow-hidden">
       <div className="mx-auto max-w-[1850px] pl-5 md:pl-10">
         <div className="pr-5 md:pr-10 mb-14">
-          <h2 className="text-[clamp(36px,48px,90px)] leading-[0.95] tracking-[-0.055em] font-[500] text-[#1a1a1a] max-w-[1200px]">
+          <h2 className="text-[clamp(36px,48px,90px)] leading-[0.95] tracking-[-0.055em] font-[500] text-white max-w-[1200px]">
             {heading}
           </h2>
         </div>
@@ -112,45 +102,22 @@ function SliderSection({ heading, product, brands }) {
         <div className="relative">
           <button
             onClick={() => scroll('left')}
-            className="absolute left-0 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute left-0 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
-            <svg
-              className="h-7 w-7"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2.4"
-                d="M15 19l-7-7 7-7"
-              />
+            <svg className="h-7 w-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4" d="M15 19l-7-7 7-7" />
             </svg>
           </button>
           <button
             onClick={() => scroll('right')}
-            className="absolute right-5 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute right-5 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
-            <svg
-              className="h-7 w-7"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2.4"
-                d="M9 5l7 7-7 7"
-              />
+            <svg className="h-7 w-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4" d="M9 5l7 7-7 7" />
             </svg>
           </button>
 
-          <div
-            ref={scrollRef}
-            className="flex gap-8 overflow-x-auto scrollbar-hide scroll-smooth pr-10"
-          >
+          <div ref={scrollRef} className="flex gap-8 overflow-x-auto scrollbar-hide scroll-smooth pr-10">
             {brands.map((brand, i) => (
               <motion.div
                 key={brand.name}
@@ -159,28 +126,15 @@ function SliderSection({ heading, product, brands }) {
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: i * 0.06 }}
                 className="group relative shrink-0 w-[92vw] md:w-[420px] rounded-[20px] overflow-hidden cursor-pointer transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_24px_48px_rgba(0,0,0,0.22)]"
-                onMouseEnter={(e) => {
-                  const v = e.currentTarget.querySelector('video')
-                  if (v) v.play()
-                }}
-                onMouseLeave={(e) => {
-                  const v = e.currentTarget.querySelector('video')
-                  v?.pause()
-                }}
+                onMouseEnter={(e) => { const v = e.currentTarget.querySelector('video'); if (v) v.play() }}
+                onMouseLeave={(e) => { const v = e.currentTarget.querySelector('video'); v?.pause() }}
                 style={{
                   height: '320px',
-                  background: product.video
-                    ? undefined
-                    : GRADIENTS[i % GRADIENTS.length],
+                  background: product.video ? undefined : GRADIENTS[i % GRADIENTS.length],
                 }}
               >
                 {product.video && (
-                  <video
-                    className="absolute inset-0 w-full h-full object-cover z-0"
-                    src={product.video}
-                    muted
-                    playsInline
-                  />
+                  <video className="absolute inset-0 w-full h-full object-cover z-0" src={product.video} muted playsInline />
                 )}
                 <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
                   <div className="absolute top-[-60%] left-[-60%] w-[60%] h-[200%] -skew-x-12 bg-gradient-to-r from-transparent via-white/[0.18] to-transparent -translate-x-full group-hover:translate-x-[400%] transition-transform duration-700 ease-in-out" />
@@ -192,9 +146,7 @@ function SliderSection({ heading, product, brands }) {
                   <h3 className="text-[20px] font-bold text-white leading-snug mb-1">
                     {brand.name} - {product.name}
                   </h3>
-                  <p className="text-[12px] text-white/65 leading-relaxed">
-                    {brand.desc}
-                  </p>
+                  <p className="text-[12px] text-white/65 leading-relaxed">{brand.desc}</p>
                 </div>
               </motion.div>
             ))}

@@ -1,7 +1,7 @@
 import ProductDetail from "@/components/ProductDetail";
 
 export const metadata = {
-  title: "Residential Solar Battery — Aussieenergreen",
+  title: "Residential Solar Battery — CrestWave Energy",
   description: "Store excess solar energy with residential battery storage solutions.",
 };
 

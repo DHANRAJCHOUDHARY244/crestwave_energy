@@ -17,7 +17,7 @@ function CallPulse() {
     <div className="relative flex items-center justify-center w-20 h-20">
       {/* OUTER LIGHT PINK GLOW */}
       <motion.div
-        className="absolute rounded-full bg-[#ffc1d6]"
+        className="absolute rounded-full bg-[#00C8F8]/30"
         style={{
           width: 80,
           height: 80,
@@ -36,7 +36,7 @@ function CallPulse() {
 
       {/* PINK RING */}
       <motion.div
-        className="absolute rounded-full border-[10px] border-[#ff2f86]"
+        className="absolute rounded-full border-[10px] border-[#00C8F8]"
         style={{
           width: 70,
           height: 70,
@@ -53,12 +53,12 @@ function CallPulse() {
 
       {/* CENTER BUTTON */}
       <motion.div
-        className="relative z-10 flex items-center justify-center rounded-full bg-[#ff006e]"
+        className="relative z-10 flex items-center justify-center rounded-full bg-[#00C8F8]"
         style={{
           width: 42,
           height: 42,
           boxShadow:
-            '0 0 30px rgba(255,0,110,0.45), inset 0 0 10px rgba(255,255,255,0.12)',
+            '0 0 30px rgba(0,200,248,0.45), inset 0 0 10px rgba(255,255,255,0.12)',
         }}
         animate={{
           scale: [1, 1.04, 1],
@@ -72,7 +72,7 @@ function CallPulse() {
         <Phone
           size={18}
           strokeWidth={3.5}
-          className="text-gray-900 fill-white rotate-[12deg]"
+          className="text-white fill-white rotate-[12deg]"
         />
       </motion.div>
     </div>
@@ -101,16 +101,15 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: 'easeOut' }}
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           scrolled
-            ? ' bg-green-50/95 backdrop-blur-xl border-b border-green-200 shadow-lg shadow-green-200/20'
+            ? ' bg-[#08121E]/95 backdrop-blur-xl border-b border-[#2A3A4C] shadow-lg shadow-[#00C8F8]/10'
             : 'bg-transparent'
         }`}
       >
         <nav className="mx-auto max-w-7xl flex items-center justify-between px-4 sm:px-6 lg:px-8 h-16 lg:h-20">
           <Link href="/" className="flex items-center gap-2 shrink-0">
             <Image
-              // src="/Aussie_l.png"
-              src="/Aussie_main_logo.jpeg"
-              alt="Aussieenergreen"
+              src="/Logo_Blue/transp/4.png"
+              alt="CrestWave Energy"
               width={160}
               height={40}
               className="h-8 w-auto"
@@ -127,20 +126,20 @@ export default function Navbar() {
                   <MegaDropdown
                     key={link.label}
                     label={link.label}
-                    children={link.children}
+                    // children={link.children}
                   />
                 ) : (
                   <NavDropdown
                     key={link.label}
                     label={link.label}
-                    children={link.children}
+                    // children={link.children}
                   />
                 )
               ) : (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200"
+                  className="text-sm font-medium text-[#B8C4D4] hover:text-white transition-colors duration-200"
                 >
                   {link.label}
                 </Link>
@@ -151,14 +150,14 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href={`tel:${phone}`}
-              className="flex items-center gap-2 text-sm font-semibold text-gray-900 hover:text-[#0a3926] transition-colors group"
+              className="flex items-center gap-2 text-sm font-semibold text-white hover:text-[#00C8F8] transition-colors group"
             >
               <CallPulse />
               {phone}
             </a>
             <Link
               href="/request-a-quote"
-              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold rounded-full bg-[#2b8f52] text-white hover:bg-green-400 transition-colors duration-200"
+              className="inline-flex items-center px-5 py-2.5 text-sm font-semibold rounded-full bg-[#00C8F8] text-white hover:bg-[#009DD9] transition-colors duration-200"
             >
               Request a Quote
             </Link>
@@ -166,7 +165,7 @@ export default function Navbar() {
 
           <button
             onClick={() => setMobileOpen(true)}
-            className="lg:hidden p-2 -mr-2 text-gray-600 hover:text-gray-900 transition-colors"
+            className="lg:hidden p-2 -mr-2 text-[#B8C4D4] hover:text-white transition-colors"
             aria-label="Open menu"
           >
             <svg

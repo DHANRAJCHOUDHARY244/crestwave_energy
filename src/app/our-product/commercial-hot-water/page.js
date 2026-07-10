@@ -1,7 +1,7 @@
 import ProductDetail from "@/components/ProductDetail";
 
 export const metadata = {
-  title: "Commercial Hot Water System — Aussieenergreen",
+  title: "Commercial Hot Water System — CrestWave Energy",
   description: "High-capacity commercial hot water solutions for businesses and large buildings.",
 };
 

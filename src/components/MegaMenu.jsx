@@ -8,7 +8,7 @@ const menuData = [
   {
     title: "Space Heating & Cooling System",
     icon: (
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00C8F8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 2v4" /><path d="M12 18v4" /><path d="M4.93 10.93l2.83 2.83" /><path d="M16.24 7.76l2.83-2.83" /><path d="M2 12h4" /><path d="M18 12h4" /><path d="M4.93 13.07l2.83-2.83" /><path d="M16.24 16.24l2.83 2.83" /><circle cx="12" cy="12" r="3" />
       </svg>
     ),
@@ -21,7 +21,7 @@ const menuData = [
   {
     title: "Hot Water System",
     icon: (
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00C8F8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z" />
         <path d="M12 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />
       </svg>
@@ -34,7 +34,7 @@ const menuData = [
   {
     title: "Solar Battery",
     icon: (
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00C8F8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="7" width="16" height="10" rx="2" />
         <path d="M22 11v2" /><path d="M6 11v2" /><path d="M10 11v2" /><path d="M14 11v2" />
       </svg>
@@ -73,7 +73,7 @@ export default function MegaMenu() {
       {/* Trigger */}
       <Link
         href="/our-product"
-        className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 flex items-center gap-1"
+        className="text-sm font-medium text-[#B8C4D4] hover:text-white transition-colors duration-200 flex items-center gap-1"
       >
         Our Product
         <motion.svg
@@ -103,14 +103,14 @@ export default function MegaMenu() {
             onMouseEnter={handleEnter}
             onMouseLeave={handleLeave}
           >
-            <div className="bg-white rounded-2xl shadow-xl shadow-gray-200/50 border border-gray-100 p-8 w-[720px]">
+            <div className="bg-[#101A28] rounded-2xl shadow-xl shadow-black/30 border border-[#2A3A4C] p-8 w-[720px]">
               <div className="flex gap-0">
                 {/* Column 1: Overview */}
-                <div className="pr-8 border-r border-gray-200 w-[200px] shrink-0">
-                  <h3 className="text-base font-semibold text-gray-900 mb-2">
+                <div className="pr-8 border-r border-[#2A3A4C] w-[200px] shrink-0">
+                  <h3 className="text-base font-semibold text-white mb-2">
                     Our Products
                   </h3>
-                  <p className="text-xs text-gray-400 leading-relaxed">
+                  <p className="text-xs text-[#7E8B99] leading-relaxed">
                     Premium solar and energy-efficient solutions for your home
                     and business.
                   </p>
@@ -121,12 +121,12 @@ export default function MegaMenu() {
                   <div
                     key={col.title}
                     className={`flex-1 px-6 ${
-                      i < menuData.length - 1 ? "border-r border-gray-200" : ""
+                      i < menuData.length - 1 ? "border-r border-[#2A3A4C]" : ""
                     }`}
                   >
                     <div className="flex items-center gap-2 mb-4">
                       {col.icon}
-                      <h4 className="text-sm font-semibold text-gray-900">
+                      <h4 className="text-sm font-semibold text-white">
                         {col.title}
                       </h4>
                     </div>
@@ -136,7 +136,7 @@ export default function MegaMenu() {
                           <Link
                             href={link.href}
                             onClick={() => setOpen(false)}
-                            className="text-sm text-gray-500 hover:text-green-600 transition-colors duration-200 block"
+                            className="text-sm text-[#7E8B99] hover:text-[#00C8F8] transition-colors duration-200 block"
                           >
                             {link.label}
                           </Link>

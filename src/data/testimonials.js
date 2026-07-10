@@ -3,7 +3,7 @@ export const testimonials = [
     name: "Sarah Mitchell",
     role: "Homeowner, Melbourne",
     content:
-      "Aussieenergreen transformed our energy bills. The 10.12kW system paid for itself faster than we expected. The installation team was professional and tidy.",
+      "CrestWave Energy transformed our energy bills. The 10.12kW system paid for itself faster than we expected. The installation team was professional and tidy.",
     rating: 5,
     avatar: "SM",
   },
@@ -19,7 +19,7 @@ export const testimonials = [
     name: "Mark Thompson",
     role: "Business Owner, Ballarat",
     content:
-      "Installed commercial solar across our warehouse. Aussieenergreen handled everything from design to grid connection approval. Couldn't be happier.",
+      "Installed commercial solar across our warehouse. CrestWave Energy handled everything from design to grid connection approval. Couldn't be happier.",
     rating: 5,
     avatar: "MT",
   },
@@ -43,7 +43,7 @@ export const testimonials = [
     name: "Robert Kim",
     role: "Property Developer, CBD",
     content:
-      "We've used Aussieenergreen for three apartment projects now. Consistent quality, competitive pricing, and always on schedule. Our go-to energy partner.",
+      "We've used CrestWave Energy for three apartment projects now. Consistent quality, competitive pricing, and always on schedule. Our go-to energy partner.",
     rating: 5,
     avatar: "RK",
   },

@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { hybridBattery } from "@/data/solar-content";
 
 export const metadata = {
-  title: `$hybridBattery.tag — Aussieenergreen`,
+  title: `$hybridBattery.tag — CrestWave Energy`,
   description: hybridBattery.description,
 };
 

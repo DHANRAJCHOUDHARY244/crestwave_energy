@@ -2,17 +2,17 @@ import ContactForm from '@/components/ContactForm'
 import PageHero from '@/components/PageHero'
 
 export const metadata = {
-  title: 'Contact — Aussieenergreen Solar Victoria',
+  title: 'Contact — CrestWave Energy Solar Victoria',
   description:
-    'Get your free solar quote. Contact Aussieenergreen at 1300 786 266 or fill out our online form. Servicing all of Victoria.',
+    'Get your free solar quote. Call +61466930804 or fill out our online form. Servicing all of Australia.',
 }
 
 const info = [
   {
     icon: '📞',
     title: 'Phone',
-    value: '+61433996262',
-    href: 'tel:+61433996262',
+    value: '+61466930804',
+    href: 'tel:+61466930804',
   },
   {
     icon: '📧',
@@ -23,7 +23,7 @@ const info = [
   {
     icon: '📍',
     title: 'Office',
-    value: '44/2 Fastline Road Trunganina VIC 3029',
+    value: 'Level 1, 11-17 Swanson Court, Belconnen ACT 2617',
     href: null,
   },
   {
@@ -54,21 +54,21 @@ export default function ContactPage() {
               {info.map((item) => (
                 <div
                   key={item.title}
-                  className="rounded-xl border border-green-200 bg-white/50 p-5"
+                  className="rounded-xl border border-[#2A3A4C] bg-[#101A28]/80 p-5"
                 >
                   <div className="text-2xl mb-2">{item.icon}</div>
-                  <h3 className="text-sm font-semibold text-gray-500 mb-1">
+                  <h3 className="text-sm font-semibold text-[#7E8B99] mb-1">
                     {item.title}
                   </h3>
                   {item.href ? (
                     <a
                       href={item.href}
-                      className="text-sm text-gray-900 hover:text-[#0a3926] transition-colors"
+                      className="text-sm text-white hover:text-[#00C8F8] transition-colors"
                     >
                       {item.value}
                     </a>
                   ) : (
-                    <p className="text-sm text-gray-900">{item.value}</p>
+                    <p className="text-sm text-white">{item.value}</p>
                   )}
                 </div>
               ))}

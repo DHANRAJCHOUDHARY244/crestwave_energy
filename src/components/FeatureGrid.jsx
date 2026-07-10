@@ -15,13 +15,13 @@ export default function FeatureGrid() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-30px' }}
           transition={{ duration: 0.4, delay: i * 0.07 }}
-          className="rounded-xl border border-[#2b8f52] bg-white/50 p-6 hover:border-green-500/30 hover:bg-white transition-all duration-300"
+          className="rounded-xl border border-[#00C8F8] bg-[#101A28]/80 p-6 hover:border-[#00C8F8]/30 hover:bg-[#101A28] transition-all duration-300"
         >
           <div className="text-3xl mb-4">{feature.icon}</div>
-          <h3 className="text-lg font-semibold text-gray-900 mb-2">
+          <h3 className="text-lg font-semibold text-white mb-2">
             {feature.title}
           </h3>
-          <p className="text-sm text-gray-500 leading-relaxed">
+          <p className="text-sm text-[#7E8B99] leading-relaxed">
             {feature.description}
           </p>
         </motion.div>
@@ -41,14 +41,14 @@ export function WhyChooseUs() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-xs font-semibold tracking-[0.2em] text-[#2b8f52] uppercase">
+            <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
               Why Choose Us
             </span>
-            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
-              Why To Choose Aussieenergreen ?
+            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+              Why To Choose CrestWave Energy ?
             </h2>
-            <p className="mt-6 text-base text-gray-600 leading-relaxed max-w-lg">
-              Choose Aussieenergreen for a comfortable and sustainable home
+            <p className="mt-6 text-base text-[#B8C4D4] leading-relaxed max-w-lg">
+              Choose CrestWave Energy for a comfortable and sustainable home
               environment. We offer a variety of energy-efficient solutions,
               including heat pumps, commercial lighting and advanced air
               conditioning systems, expertly designed to keep you cool in summer
@@ -57,7 +57,7 @@ export function WhyChooseUs() {
             </p>
             <Link
               href="/about"
-              className="inline-flex items-center mt-6 text-sm font-semibold text-[#0a3926] hover:text-green-300 transition-colors"
+              className="inline-flex items-center mt-6 text-sm font-semibold text-[#00C8F8] hover:text-[#27E1FF] transition-colors"
             >
               Read More &rarr;
             </Link>
@@ -76,7 +76,7 @@ export function WhyChooseUs() {
               alt="Sustainable energy for a better future"
               width={800}
               height={600}
-              className="w-full h-full object-cover rounded-lg border border-gray-50"
+              className="w-full h-full object-cover rounded-lg border border-[#2A3A4C]"
             />
           </motion.div>
         </div>

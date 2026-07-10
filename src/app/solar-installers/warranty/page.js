@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { installersWarranty } from "@/data/solar-content";
 
 export const metadata = {
-  title: `Warranty — Aussieenergreen`,
+  title: `Warranty — CrestWave Energy`,
   description: installersWarranty.description,
 };
 

@@ -3,9 +3,9 @@ import CTASection from "@/components/CTASection";
 import PageHero from "@/components/PageHero";
 
 export const metadata = {
-  title: "Features — Aussieenergreen Solar & Energy Solutions",
+  title: "Features — CrestWave Energy Solar & Energy Solutions",
   description:
-    "Explore Aussieenergreen's energy-efficient solutions: solar panels, battery storage, air conditioning, and hot water systems for Victorian homes.",
+    "Explore CrestWave Energy's energy-efficient solutions: solar panels, battery storage, air conditioning, and hot water systems for Victorian homes.",
 };
 
 export default function FeaturesPage() {

@@ -26,42 +26,46 @@ const footerLinks = {
 
 export default function Footer() {
   return (
-    <footer className="bg-green-50 border-t border-green-200">
+    <footer className="bg-[#08121E] border-t border-[#2A3A4C]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8 lg:gap-12">
           <div className="col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Image
-                src="/Aussie_main_logo.jpeg"
-                alt="Aussieenergreen"
+                src="/Logo_Blue/transp/6.png"
+                alt="CrestWave Energy"
                 width={240}
                 height={30}
               />
             </Link>
-            <p className="text-sm text-gray-500 max-w-xs leading-relaxed mb-6">
+            <p className="text-sm text-[#7E8B99] max-w-xs leading-relaxed mb-6">
               Premium solar and energy-efficient solutions across Victoria.
               Switch to solar, stay powered.
             </p>
             <div className="flex items-center gap-4">
               <a
                 href={`tel:${phone}`}
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#00C8F8] hover:text-[#00C8F8] transition-colors"
               >
                 <Phone size={16} />
                 {phone}
               </a>
               <a
                 href="mailto:info@aussieenergreen.com.au"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0a3926] hover:text-[#10563a] transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#00C8F8] hover:text-[#00C8F8] transition-colors"
               >
                 <Mail size={16} />
                 info@aussieenergreen.com.au
               </a>
             </div>
+            <div className="mt-3 text-sm text-[#7E8B99] leading-relaxed">
+              <p>Level 1, 11-17 Swanson Court</p>
+              <p>Belconnen ACT 2617, Australia</p>
+            </div>
             <div className="flex items-center gap-4 mt-4">
               <a
-                href="https://www.facebook.com/aussieenergreen/"
-                className="text-gray-400 hover:opacity-80 transition-opacity"
+                href="https://www.facebook.com/crestwave-energy/"
+                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
                 aria-label="Facebook"
               >
                 <Image
@@ -72,8 +76,8 @@ export default function Footer() {
                 />
               </a>
               <a
-                href="https://instagram.com/aussieenergreen"
-                className="text-gray-400 hover:opacity-80 transition-opacity"
+                href="https://instagram.com/crestwave-energy"
+                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
                 aria-label="Instagram"
               >
                 <Image
@@ -84,8 +88,8 @@ export default function Footer() {
                 />
               </a>
               <a
-                href="https://x.com/aussieenergreen"
-                className="text-gray-400 hover:opacity-80 transition-opacity"
+                href="https://x.com/crestwave-energy"
+                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
                 aria-label="Twitter"
               >
                 <Image
@@ -100,15 +104,13 @@ export default function Footer() {
 
           {Object.entries(footerLinks).map(([title, links]) => (
             <div key={title}>
-              <h4 className="text-sm font-semibold text-gray-900 mb-4">
-                {title}
-              </h4>
+              <h4 className="text-sm font-semibold text-white mb-4">{title}</h4>
               <ul className="space-y-3">
                 {links.map((link) => (
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-sm text-gray-500 hover:text-[#0f4b33] transition-colors duration-200"
+                      className="text-sm text-[#7E8B99] hover:text-[#27E1FF] transition-colors duration-200"
                     >
                       {link.label}
                     </Link>
@@ -119,11 +121,10 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 pt-8 border-t border-green-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="text-xs text-gray-400 text-center sm:text-left">
+        <div className="mt-12 pt-8 border-t border-[#2A3A4C] flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="text-xs text-[#7E8B99] text-center sm:text-left">
             <p>
-              &copy; {new Date().getFullYear()} Aussieenergreen. All rights
-              reserved.
+              &copy; 2026 CrestWave Energy. All development rights reserved.
             </p>
           </div>
           <div className="flex items-center gap-6">
@@ -133,14 +134,14 @@ export default function Footer() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-xs text-gray-400 hover:text-[#0a3926] transition-colors"
+                  className="text-xs text-[#7E8B99] hover:text-[#00C8F8] transition-colors"
                 >
                   {link.label}
                 </Link>
               ))}
           </div>
         </div>
-        <div className="flex items-center justify-center text-xs text-gray-400 text-cente mt-6">
+        <div className="flex items-center justify-center text-xs text-[#7E8B99] text-cente mt-6">
           <p>Powered by Crestwave Digital Pty Ltd</p>
         </div>
       </div>

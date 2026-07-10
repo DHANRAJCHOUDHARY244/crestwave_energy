@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { solarBuyerGuide } from "@/data/solar-content";
 
 export const metadata = {
-  title: `$solarBuyerGuide.tag — Aussieenergreen`,
+  title: `$solarBuyerGuide.tag — CrestWave Energy`,
   description: solarBuyerGuide.description,
 };
 

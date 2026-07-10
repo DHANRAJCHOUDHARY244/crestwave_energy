@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { teslaPowerwall } from "@/data/solar-content";
 
 export const metadata = {
-  title: `$teslaPowerwall.tag — Aussieenergreen`,
+  title: `$teslaPowerwall.tag — CrestWave Energy`,
   description: teslaPowerwall.description,
 };
 

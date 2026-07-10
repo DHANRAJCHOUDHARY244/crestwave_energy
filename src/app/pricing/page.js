@@ -4,7 +4,7 @@ import CTASection from "@/components/CTASection";
 import PageHero from "@/components/PageHero";
 
 export const metadata = {
-  title: "Pricing — Aussieenergreen Solar Packages",
+  title: "Pricing — CrestWave Energy Solar Packages",
   description:
     "Affordable solar packages for Victorian homes. Starting from $4,990 with STC rebates applied. Get your free quote today.",
 };

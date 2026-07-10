@@ -1,37 +1,37 @@
 export const faqs = [
   {
-    question: "How much can I save with solar panels?",
+    question: "What services does CrestWave Energy provide?",
     answer:
-      "Most households save between $1,200 and $2,500 per year on electricity bills. The exact amount depends on your energy usage, system size, roof orientation, and local feed-in tariffs. Our free consultation provides a personalised savings estimate.",
+      "CrestWave Energy provides residential solar installation, commercial solar systems, solar battery storage, EV charger installation, heat pumps, air conditioning, and complete renewable energy solutions across ACT, NSW, and selected regions of Australia.",
   },
   {
-    question: "What government rebates are available?",
+    question: "Why choose CrestWave Energy?",
     answer:
-      "Australian households can access federal STCs (Small-scale Technology Certificates) that reduce upfront costs by $2,500–$4,000. Victoria also offers the Solar Homes rebate of up to $1,400 plus interest-free loan options. We handle all rebate paperwork for you.",
+      "CrestWave Energy delivers premium-quality products, CEC-compliant installations, competitive pricing, government rebate assistance, and excellent after-sales support to help customers reduce electricity costs.",
   },
   {
-    question: "How long does installation take?",
+    question: "Does CrestWave Energy help with government rebates?",
     answer:
-      "A standard residential solar installation takes 1 day. Larger systems or those with batteries may take 2 days. Air conditioning installations typically take 4–8 hours. We schedule at your convenience and clean up completely after.",
+      "Yes. CrestWave Energy assists eligible customers in applying for available Federal, ACT, NSW, and Victorian solar and battery rebate programs wherever applicable.",
   },
   {
-    question: "What warranty do your products come with?",
+    question: "Can solar panels reduce my electricity bills?",
     answer:
-      "Solar panels: 25-year performance warranty. Inverters: 10-year warranty (extendable to 15). Batteries: 10-year warranty. Air conditioners: 5-year full parts and labour. All installations come with a 5-year workmanship warranty.",
+      "Yes. A professionally designed solar system can significantly reduce your electricity bills by generating clean renewable energy and reducing dependence on the electricity grid.",
   },
   {
-    question: "Do you service regional Victoria?",
+    question: "Does CrestWave Energy install solar batteries?",
     answer:
-      "Yes! We service all of Victoria including Melbourne metro, Geelong, Ballarat, Bendigo, Gippsland, Mornington Peninsula, and the Surf Coast. Travel charges may apply for locations over 100km from our office.",
+      "Yes. We supply and install premium battery brands including FoxESS, Sungrow, Alpha ESS, GoodWe, Sigenergy, Sofar Solar, Dyness, Pylontech, and many more.",
   },
   {
-    question: "Can I add a battery to my existing solar system?",
+    question: "How long does solar installation take?",
     answer:
-      "Absolutely. Most existing solar systems can be retrofitted with battery storage. We'll assess your current inverter and recommend compatible options. AC-coupled batteries can be added without modifying your existing panels.",
+      "Most residential solar installations are completed within one day, while larger commercial projects may require additional time depending on system size.",
   },
   {
-    question: "How do I claim the feed-in tariff?",
+    question: "Do you offer free quotes?",
     answer:
-      "Once your system is installed and connected to the grid, your energy retailer automatically credits your bill for excess energy exported. Current feed-in tariffs range from 5c to 12c per kWh depending on your retailer. We'll help you switch to the best plan.",
+      "Yes. CrestWave Energy provides free consultations, site assessments, and no-obligation quotations.",
   },
 ];

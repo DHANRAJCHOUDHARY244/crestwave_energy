@@ -93,7 +93,7 @@ export default function BatteriesPage() {
         />
       </section>
 
-      <div className="bg-green-50">
+      <div className="bg-[#08121E]">
         {sections.map((section, i) => (
           <SliderSection
             key={i}
@@ -132,7 +132,7 @@ function SliderSection({ heading, product, brands }) {
         <div className="relative">
           <button
             onClick={() => scroll('left')}
-            className="absolute left-0 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute left-0 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
             <svg
               className="h-7 w-7"
@@ -150,7 +150,7 @@ function SliderSection({ heading, product, brands }) {
           </button>
           <button
             onClick={() => scroll('right')}
-            className="absolute right-5 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute right-5 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
             <svg
               className="h-7 w-7"

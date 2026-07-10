@@ -14,7 +14,7 @@ const resourceCards = [
 ];
 
 export const metadata = {
-  title: "Resources — Aussieenergreen Solar Guides",
+  title: "Resources — CrestWave Energy Solar Guides",
   description: "Solar rebates, savings calculator, installation guides, and warranty information.",
 };
 
@@ -22,15 +22,15 @@ export default function ResourcesPage() {
   return (
     <>
       <PageHero tag="Resources" title="Helpful Guides & Tools" description="Everything you need to make an informed decision about solar energy." />
-      <section className="py-20 bg-green-50">
+      <section className="py-20 bg-[#08121E]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
             {resourceCards.map((r, i) => (
               <AnimatedCard key={r.title} delay={i * 0.07} className="p-6 bg-white">
                 <div className="text-3xl mb-4">{r.icon}</div>
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">{r.title}</h3>
-                <p className="text-sm text-gray-500 mb-4">{r.desc}</p>
-                <Link href={r.href} className="text-sm font-semibold text-green-600 hover:text-green-500">Learn More &rarr;</Link>
+                <h3 className="text-lg font-semibold text-white mb-2">{r.title}</h3>
+                <p className="text-sm text-[#7E8B99] mb-4">{r.desc}</p>
+                <Link href={r.href} className="text-sm font-semibold text-[#00C8F8] hover:text-[#00C8F8]/100">Learn More &rarr;</Link>
               </AnimatedCard>
             ))}
           </div>

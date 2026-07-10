@@ -31,7 +31,7 @@ export default function PageHero({ tag, title, description }) {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="inline-block text-xs font-semibold tracking-[0.2em] text-[#0a3926] uppercase mb-4"
+          className="inline-block text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase mb-4"
         >
           {tag}
         </motion.span>
@@ -39,7 +39,7 @@ export default function PageHero({ tag, title, description }) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-3xl sm:text-4xl lg:text-6xl font-bold text-gray-900 tracking-tight"
+          className="text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight"
         >
           {title}
         </motion.h1>
@@ -48,7 +48,7 @@ export default function PageHero({ tag, title, description }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto"
+            className="mt-4 text-lg text-[#B8C4D4] max-w-2xl mx-auto"
           >
             {description}
           </motion.p>

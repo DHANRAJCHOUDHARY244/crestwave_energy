@@ -363,7 +363,7 @@ export const teslaPowerwall = {
   faqs: [
     { q: "Can Powerwall power my whole house?", a: "One Powerwall covers essential circuits. Two Powerwalls (27kWh) can run most homes including air conditioning for a full day." },
     { q: "Does Powerwall work without solar?", a: "Yes — it can charge from the grid during off-peak rates and discharge during peak times for arbitrage savings." },
-    { q: "Is Powerwall available in Australia?", a: "Yes, Tesla Powerwall 3 is available now through certified installers including Aussieenergreen." },
+    { q: "Is Powerwall available in Australia?", a: "Yes, Tesla Powerwall 3 is available now through certified installers including CrestWave Energy." },
   ],
   cta: { heading: "Get Tesla Powerwall", body: "Australia's best-selling home battery.", primaryHref: "/request-a-quote", primaryLabel: "Get Powerwall Quote" },
 };
@@ -601,9 +601,9 @@ export const inverterComparison = makeInverter("Compare", "Inverter Comparison",
 export const inverterWarranty = makeInverter("Warranty", "Inverter Warranty Support",
   "Understanding inverter warranties and how to make a claim if something goes wrong.",
   "Quality inverters come with 10-year standard warranties, extendable to 20-25 years. Warranties cover manufacturing defects and performance below rated specifications. Registration within 30 days of installation is usually required.",
-  "We handle warranty claims for all systems we install. Aussieenergreen maintains records of your installation date, serial numbers, and compliance certificates — everything needed for a smooth warranty process.",
+  "We handle warranty claims for all systems we install. CrestWave Energy maintains records of your installation date, serial numbers, and compliance certificates — everything needed for a smooth warranty process.",
   ["10-year standard, extendable to 20-25 years", "Covers manufacturing defects and performance issues", "Registration required within 30 days of install", "We maintain all your warranty documentation"],
-  ["Aussieenergreen handles warranty claims for our installs", "Fast replacement process — minimal downtime", "Keep your inverter firmware updated", "Warranty remains valid if you sell your home"]);
+  ["CrestWave Energy handles warranty claims for our installs", "Fast replacement process — minimal downtime", "Keep your inverter firmware updated", "Warranty remains valid if you sell your home"]);
 
 export const inverterBuyerGuide = makeInverter("Guide", "Inverter Buyer Guide",
   "How to choose the right inverter for your solar system — sizing, features, brands, and costs.",
@@ -631,21 +631,21 @@ export const localInstallers = {
       ],
     },
     {
-      kicker: "Aussieenergreen",
+      kicker: "CrestWave Energy",
       heading: "Our Installation Network",
-      body: "Aussieenergreen works with a vetted network of CEC-accredited installers across Australia. Every installer in our network has passed our quality audit: verified credentials, insurance, workmanship history, and customer satisfaction ratings. You get local expertise backed by Aussieenergreen quality assurance.",
+      body: "CrestWave Energy works with a vetted network of CEC-accredited installers across Australia. Every installer in our network has passed our quality audit: verified credentials, insurance, workmanship history, and customer satisfaction ratings. You get local expertise backed by CrestWave Energy quality assurance.",
       image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80",
       bullets: [
         "All installers CEC-accredited and fully insured",
         "Vetted for quality, reliability, and customer satisfaction",
-        "Backed by Aussieenergreen's quality guarantee",
+        "Backed by CrestWave Energy's quality guarantee",
         "Coverage across all Australian states and territories",
       ],
     },
   ],
   faqs: [
-    { q: "How do I know an installer is qualified?", a: "Look for CEC (Clean Energy Council) accreditation. All Aussieenergreen installers are CEC-accredited and we verify credentials before onboarding." },
-    { q: "Should I get multiple quotes?", a: "Yes — we recommend 3 quotes. Aussieenergreen can provide multiple quotes through our installer network, making comparison easy." },
+    { q: "How do I know an installer is qualified?", a: "Look for CEC (Clean Energy Council) accreditation. All CrestWave Energy installers are CEC-accredited and we verify credentials before onboarding." },
+    { q: "Should I get multiple quotes?", a: "Yes — we recommend 3 quotes. CrestWave Energy can provide multiple quotes through our installer network, making comparison easy." },
     { q: "What questions should I ask an installer?", a: "Ask about CEC accreditation, years in business, recent local installations, warranty terms, and whether they handle grid connection paperwork." },
   ],
   cta: { heading: "Find local installers", body: "Get quotes from vetted installers near you.", primaryHref: "/request-a-quote", primaryLabel: "Get Quotes" },
@@ -654,9 +654,9 @@ export const localInstallers = {
 export const certifiedInstallers = makeInverter("Certified", "Certified Solar Installers",
   "Only work with CEC-accredited professionals. Here's what certification means and why it matters.",
   "CEC (Clean Energy Council) accreditation is Australia's solar industry standard. Accredited installers have completed rigorous training on electrical safety, system design, and Australian Standards. Only CEC-accredited installations qualify for government STC rebates.",
-  "Aussieenergreen only works with CEC-accredited installers. We verify accreditation status, insurance, and workmanship history before adding any installer to our network. Your system is installed to the highest standard, every time.",
+  "CrestWave Energy only works with CEC-accredited installers. We verify accreditation status, insurance, and workmanship history before adding any installer to our network. Your system is installed to the highest standard, every time.",
   ["CEC accreditation = government-approved training", "Required for STC rebate eligibility", "Covers electrical safety and system design", "Renewed regularly with ongoing education"],
-  ["All Aussieenergreen installers are CEC-accredited", "We verify credentials and insurance before onboarding", "Quality audits on completed installations", "Full compliance with Australian Standards"]);
+  ["All CrestWave Energy installers are CEC-accredited", "We verify credentials and insurance before onboarding", "Quality audits on completed installations", "Full compliance with Australian Standards"]);
 
 export const installationProcess = makeInverter("Process", "Solar Installation Process",
   "Your step-by-step guide to solar installation — from first contact to generating power.",
@@ -688,10 +688,10 @@ export const installersResidential = makeInverter("Residential", "Residential So
 
 export const installersWarranty = makeInverter("Warranty", "Installation Warranty",
   "Peace of mind with comprehensive installation warranties covering workmanship and components.",
-  "Aussieenergreen provides a 5-year workmanship warranty on all installations — covering mounting, cabling, and labour. Panel warranties run 25-30 years. Inverter warranties run 10-25 years depending on brand. Battery warranties run 10 years. Everything is documented and registered.",
-  "If something goes wrong, one call to Aussieenergreen handles everything. We diagnose the issue, coordinate with manufacturers if needed, and send a technician. No chasing multiple companies — we're your single point of contact for the life of your system.",
+  "CrestWave Energy provides a 5-year workmanship warranty on all installations — covering mounting, cabling, and labour. Panel warranties run 25-30 years. Inverter warranties run 10-25 years depending on brand. Battery warranties run 10 years. Everything is documented and registered.",
+  "If something goes wrong, one call to CrestWave Energy handles everything. We diagnose the issue, coordinate with manufacturers if needed, and send a technician. No chasing multiple companies — we're your single point of contact for the life of your system.",
   ["5-year workmanship warranty on installation", "25-30 year panel performance warranty", "10-25 year inverter warranty (brand dependent)", "10-year battery warranty"],
-  ["Single point of contact — Aussieenergreen handles everything", "All warranties registered and documented", "Fast response — typically on-site within 48 hours", "Warranties transferable if you sell your home"]);
+  ["Single point of contact — CrestWave Energy handles everything", "All warranties registered and documented", "Fast response — typically on-site within 48 hours", "Warranties transferable if you sell your home"]);
 
 // ===================== SOLAR ENERGY =====================
 export const renewableEnergy = {

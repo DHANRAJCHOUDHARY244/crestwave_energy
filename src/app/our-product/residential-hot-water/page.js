@@ -1,7 +1,7 @@
 import ProductDetail from "@/components/ProductDetail";
 
 export const metadata = {
-  title: "Residential Hot Water System — Aussieenergreen",
+  title: "Residential Hot Water System — CrestWave Energy",
   description: "Energy-efficient residential hot water heat pumps and solar hot water systems.",
 };
 

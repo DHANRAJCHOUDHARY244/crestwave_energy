@@ -17,8 +17,8 @@ export default function AnimatedCard({
       whileHover={
         hover ? { y: -4, transition: { duration: 0.2 } } : undefined
       }
-      className={`rounded-2xl border border-green-200 bg-white/50 transition-colors duration-300 ${
-        hover ? "hover:border-green-500/30" : ""
+      className={`rounded-2xl border border-[#2A3A4C] bg-[#101A28]/80 transition-colors duration-300 ${
+        hover ? "hover:border-[#00C8F8]/30" : ""
       } ${className}`}
     >
       {children}

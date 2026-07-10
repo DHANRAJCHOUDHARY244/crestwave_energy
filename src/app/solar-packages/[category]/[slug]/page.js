@@ -31,9 +31,9 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { category, slug } = await params
   const system = findSystem(category, slug)
-  if (!system) return { title: 'Not Found — Aussieenergreen' }
+  if (!system) return { title: 'Not Found — CrestWave Energy' }
   return {
-    title: `${system.size} ${titles[category]} Solar — Aussieenergreen`,
+    title: `${system.size} ${titles[category]} Solar — CrestWave Energy`,
     description: `${system.size} ${titles[category]} solar system — ${system.panels}, ${system.dailyOutput} daily, ${system.annualSavings} annual savings.`,
   }
 }
@@ -107,14 +107,14 @@ export default async function PackagePage({ params }) {
           <div className="absolute inset-0 bg-[#050a08]/45" />
         </div>
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-block text-xs font-semibold tracking-[0.2em] text-[#0a3926] bg-white/80 backdrop-blur-sm px-4 py-1.5 rounded-full uppercase mb-4">
+          <span className="inline-block text-xs font-semibold tracking-[0.2em] text-[#00C8F8] bg-[#101A28]/90 backdrop-blur-sm px-4 py-1.5 rounded-full uppercase mb-4">
             {titles[category]} Solar Package
           </span>
           <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight">
             {system.size}{' '}
-            <span className="text-green-300">{titles[category]} Solar System</span>
+            <span className="text-[#27E1FF]">{titles[category]} Solar System</span>
           </h1>
-          <p className="mt-4 text-lg text-green-100 max-w-2xl mx-auto">
+          <p className="mt-4 text-lg text-[#B8C4D4] max-w-2xl mx-auto">
             {system.bestFor}
           </p>
         </div>
@@ -125,16 +125,16 @@ export default async function PackagePage({ params }) {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             <div>
-              <span className="text-xs font-semibold tracking-[0.15em] text-green-500 uppercase">
+              <span className="text-xs font-semibold tracking-[0.15em] text-[#00C8F8]/100 uppercase">
                 System Overview
               </span>
-              <h2 className="mt-3 text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight">
+              <h2 className="mt-3 text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight">
                 {system.size} Solar Package
               </h2>
-              <p className="mt-4 text-2xl sm:text-3xl font-bold text-green-500">
+              <p className="mt-4 text-2xl sm:text-3xl font-bold text-[#00C8F8]/100">
                 {system.price}
               </p>
-              <p className="mt-1 text-sm text-gray-500">
+              <p className="mt-1 text-sm text-[#7E8B99]">
                 {category === 'commercial' ? 'Before tax incentives & instant asset write-off' : 'After government rebates'}
               </p>
 
@@ -147,10 +147,10 @@ export default async function PackagePage({ params }) {
                   { icon: Zap, label: 'Inverter', value: system.inverter },
                   { icon: Ruler, label: 'Roof Space', value: system.roofSpace },
                 ].map((stat) => (
-                  <div key={stat.label} className="bg-green-50/50 rounded-xl p-4">
-                    <stat.icon className="h-5 w-5 text-green-500 mb-2" />
-                    <p className="text-xs text-gray-500 mb-0.5">{stat.label}</p>
-                    <p className="text-sm font-semibold text-gray-900">{stat.value}</p>
+                  <div key={stat.label} className="bg-[#08121E]/50 rounded-xl p-4">
+                    <stat.icon className="h-5 w-5 text-[#00C8F8]/100 mb-2" />
+                    <p className="text-xs text-[#7E8B99] mb-0.5">{stat.label}</p>
+                    <p className="text-sm font-semibold text-white">{stat.value}</p>
                   </div>
                 ))}
               </div>
@@ -160,12 +160,12 @@ export default async function PackagePage({ params }) {
               <img
                 src={system.image}
                 alt={system.size}
-                className="rounded-2xl shadow-xl shadow-green-900/5 ring-1 ring-green-100 w-full h-[400px] object-cover"
+                className="rounded-2xl shadow-xl shadow-black/20 ring-1 ring-[#2A3A4C] w-full h-[400px] object-cover"
               />
               <div className="mt-8 space-y-3">
                 {system.features.map((f, j) => (
-                  <div key={j} className="flex items-start gap-3 text-sm text-gray-700">
-                    <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-0.5" />
+                  <div key={j} className="flex items-start gap-3 text-sm text-[#B8C4D4]">
+                    <CheckCircle className="h-5 w-5 text-[#00C8F8]/100 shrink-0 mt-0.5" />
                     <span>{f}</span>
                   </div>
                 ))}
@@ -176,13 +176,13 @@ export default async function PackagePage({ params }) {
       </section>
 
       {/* WHAT'S INCLUDED */}
-      <section className="py-20 lg:py-28 bg-green-50/30">
+      <section className="py-20 lg:py-28 bg-[#08121E]/30">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-xs font-semibold tracking-[0.15em] text-green-500 uppercase">
+            <span className="text-xs font-semibold tracking-[0.15em] text-[#00C8F8]/100 uppercase">
               What's Included
             </span>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
+            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Your {system.size} Package Includes
             </h2>
           </div>
@@ -194,10 +194,10 @@ export default async function PackagePage({ params }) {
               { title: 'Full Installation', desc: 'CEC-accredited installation with 5-year workmanship warranty' },
               { title: 'Grid Connection', desc: 'All paperwork, metering, and grid connection handled for you' },
             ].map((inc, i) => (
-              <div key={i} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-green-100">
-                <CheckCircle className="h-6 w-6 text-green-500 mb-3" />
-                <h4 className="font-semibold text-gray-900 mb-2">{inc.title}</h4>
-                <p className="text-sm text-gray-600 leading-relaxed">{inc.desc}</p>
+              <div key={i} className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]">
+                <CheckCircle className="h-6 w-6 text-[#00C8F8]/100 mb-3" />
+                <h4 className="font-semibold text-white mb-2">{inc.title}</h4>
+                <p className="text-sm text-[#B8C4D4] leading-relaxed">{inc.desc}</p>
               </div>
             ))}
           </div>
@@ -208,8 +208,8 @@ export default async function PackagePage({ params }) {
       <section className="py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-xs font-semibold tracking-[0.15em] text-green-500 uppercase">FAQ</span>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
+            <span className="text-xs font-semibold tracking-[0.15em] text-[#00C8F8]/100 uppercase">FAQ</span>
+            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Common Questions
             </h2>
           </div>
@@ -220,9 +220,9 @@ export default async function PackagePage({ params }) {
               { q: 'Are government rebates available?', a: `Yes — federal STCs reduce the upfront cost. ${category === 'commercial' ? 'Businesses also benefit from the instant asset write-off.' : 'Additional state rebates may apply in VIC, NSW, SA, and ACT.'}` },
               { q: 'Can I add a battery later?', a: 'Yes — all our systems are battery-ready. You can add storage anytime without replacing your inverter.' },
             ].map((faq, i) => (
-              <div key={i} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-green-100">
-                <h3 className="text-base font-semibold text-gray-900">{faq.q}</h3>
-                <p className="mt-2 text-sm text-gray-600 leading-relaxed">{faq.a}</p>
+              <div key={i} className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]">
+                <h3 className="text-base font-semibold text-white">{faq.q}</h3>
+                <p className="mt-2 text-sm text-[#B8C4D4] leading-relaxed">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -233,23 +233,23 @@ export default async function PackagePage({ params }) {
       <section className="py-20 lg:py-28">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <div className="rounded-3xl bg-[#d1c2f4] p-10 sm:p-14 shadow-xl shadow-purple-200/30">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Ready for your {system.size} system?
             </h2>
-            <p className="mt-3 text-base text-gray-700 max-w-lg mx-auto">
+            <p className="mt-3 text-base text-[#B8C4D4] max-w-lg mx-auto">
               Get a free custom quote and start saving with solar today.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href={`/request-a-quote?system=${encodeURIComponent(system.size)}%20${titles[category]}`}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-green-500 px-8 py-3.5 text-sm font-semibold text-white hover:bg-green-400 transition-all duration-200 hover:-translate-y-0.5"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#101A28] px-8 py-3.5 text-sm font-semibold text-white hover:bg-[#009DD9] transition-all duration-200 hover:-translate-y-0.5"
               >
                 Request a Quote
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/contact-us"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-gray-900 hover:bg-gray-50 transition-all duration-200 border border-gray-200"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#101A28] px-8 py-3.5 text-sm font-semibold text-white hover:bg-gray-50 transition-all duration-200 border border-[#2A3A4C]"
               >
                 Talk to an Expert
               </Link>

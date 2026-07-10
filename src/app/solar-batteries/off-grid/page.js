@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { offGridBattery } from "@/data/solar-content";
 
 export const metadata = {
-  title: `$offGridBattery.tag — Aussieenergreen`,
+  title: `$offGridBattery.tag — CrestWave Energy`,
   description: offGridBattery.description,
 };
 

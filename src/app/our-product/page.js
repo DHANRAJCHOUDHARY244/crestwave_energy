@@ -3,7 +3,7 @@ import CTASection from "@/components/CTASection";
 import PageHero from "@/components/PageHero";
 
 export const metadata = {
-  title: "Our Product — Aussieenergreen Solar & Energy",
+  title: "Our Product — CrestWave Energy Solar & Energy",
   description: "Premium solar panels, battery storage, air conditioning, and hot water systems.",
 };
 

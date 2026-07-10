@@ -31,7 +31,7 @@ export default function WelcomeModal() {
   }, [])
 
   const inputClass =
-    'w-full px-4 py-3 rounded-lg border border-green-200 bg-white text-gray-900 placeholder:text-gray-400 text-sm focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500/30 transition-all duration-200'
+    'w-full px-4 py-3 rounded-lg border border-[#2A3A4C] bg-[#101A28] text-white placeholder:text-[#7E8B99] text-sm focus:outline-none focus:border-[#00C8F8] focus:ring-1 focus:ring-[#00C8F8]/30 transition-all duration-200'
 
   return (
     <AnimatePresence>
@@ -52,7 +52,7 @@ export default function WelcomeModal() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.92, y: 24 }}
             transition={{ duration: 0.35, ease: 'easeOut' }}
-            className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl"
+            className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-[#101A28] shadow-2xl"
           >
             {/* Close button */}
             <button
@@ -175,12 +175,12 @@ export default function WelcomeModal() {
 
               <button
                 type="submit"
-                className="w-full rounded-xl bg-gradient-to-r from-green-500 to-green-700 py-3.5 text-base font-bold tracking-wide text-white shadow-lg shadow-green-500/25 transition-all duration-200 hover:from-green-400 hover:to-green-600 hover:shadow-green-500/40"
+                className="w-full rounded-xl bg-gradient-to-r from-[#00C8F8] to-[#009DD9] py-3.5 text-base font-bold tracking-wide text-white shadow-lg shadow-[#00C8F8]/25 transition-all duration-200 hover:from-[#27E1FF] hover:to-[#00C8F8] hover:shadow-[#00C8F8]/40"
               >
                 SUBMIT REQUEST
               </button>
 
-              <p className="text-center text-xs text-gray-400">
+              <p className="text-center text-xs text-[#7E8B99]">
                 We respect your privacy. No spam, ever.
               </p>
             </form>
@@ -270,7 +270,7 @@ export default function WelcomeModal() {
 //   }
 
 //   const inputClass =
-//     'w-full px-4 py-3 rounded-lg border border-green-200 bg-white text-gray-900 placeholder:text-gray-400 text-sm focus:outline-none focus:border-green-500 focus:ring-1 focus:ring-green-500/30 transition-all duration-200'
+//     'w-full px-4 py-3 rounded-lg border border-[#2A3A4C] bg-[#101A28] text-white placeholder:text-[#7E8B99] text-sm focus:outline-none focus:border-[#00C8F8] focus:ring-1 focus:ring-[#00C8F8]/30 transition-all duration-200'
 //   const errorClass = 'border-red-400 focus:border-red-500 focus:ring-red-500/30'
 
 //   return (
@@ -292,12 +292,12 @@ export default function WelcomeModal() {
 //             animate={{ opacity: 1, scale: 1, y: 0 }}
 //             exit={{ opacity: 0, scale: 0.92, y: 24 }}
 //             transition={{ duration: 0.35, ease: 'easeOut' }}
-//             className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl"
+//             className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-[#101A28] shadow-2xl"
 //           >
 //             {/* Close button */}
 //             <button
 //               onClick={close}
-//               className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full cursor-pointer bg-red-500 hover:bg-red-600 text-gray-900 flex items-center justify-center text-sm font-bold shadow-md transition-colors duration-200"
+//               className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full cursor-pointer bg-red-500 hover:bg-red-600 text-white flex items-center justify-center text-sm font-bold shadow-md transition-colors duration-200"
 //               aria-label="Close modal"
 //             >
 //               ✕
@@ -306,10 +306,10 @@ export default function WelcomeModal() {
 //             {submitted ? (
 //               <div className="p-10 text-center">
 //                 <div className="text-5xl mb-4">✅</div>
-//                 <h3 className="text-2xl font-bold text-gray-900 mb-2">
+//                 <h3 className="text-2xl font-bold text-white mb-2">
 //                   Thank You!
 //                 </h3>
-//                 <p className="text-gray-500">
+//                 <p className="text-[#7E8B99]">
 //                   We&apos;ll get back to you within 24 hours.
 //                 </p>
 //               </div>
@@ -434,7 +434,7 @@ export default function WelcomeModal() {
 //                   <button
 //                     type="submit"
 //                     disabled={loading}
-//                     className="w-full py-3.5 rounded-xl bg-gradient-to-r from-green-500 to-green-700 hover:from-green-400 hover:to-green-600 text-gray-900 font-bold text-base tracking-wide shadow-lg shadow-green-500/25 hover:shadow-green-500/40 transition-all duration-200 disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+//                     className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#00C8F8] to-[#009DD9] hover:from-[#27E1FF] hover:to-[#00C8F8] text-white font-bold text-base tracking-wide shadow-lg shadow-[#00C8F8]/25 hover:shadow-[#00C8F8]/40 transition-all duration-200 disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2"
 //                   >
 //                     {loading ? (
 //                       <>
@@ -464,7 +464,7 @@ export default function WelcomeModal() {
 //                     )}
 //                   </button>
 
-//                   <p className="text-xs text-gray-400 text-center">
+//                   <p className="text-xs text-[#7E8B99] text-center">
 //                     We respect your privacy. No spam, ever.
 //                   </p>
 //                 </form>

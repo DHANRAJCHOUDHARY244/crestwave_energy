@@ -39,7 +39,7 @@ export const features = [
 
 export const whyChooseUs = {
   tag: "WHY CHOOSE US",
-  title: "Why To Choose Aussieenergreen?",
+  title: "Why To Choose CrestWave Energy?",
   description:
-    "Choose Aussieenergreen for a comfortable and sustainable home environment. We offer a variety of energy-efficient solutions, including heat pumps, commercial lighting and advanced air conditioning systems, expertly designed to keep you cool in summer and warm in winter – all while saving you money on your energy bills.",
+    "Choose CrestWave Energy for a comfortable and sustainable home environment. We offer a variety of energy-efficient solutions, including heat pumps, commercial lighting and advanced air conditioning systems, expertly designed to keep you cool in summer and warm in winter – all while saving you money on your energy bills.",
 };

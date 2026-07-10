@@ -30,7 +30,7 @@ export default function NavDropdown({ label, children }) {
       onMouseLeave={handleLeave}
     >
       <button
-        className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 flex items-center gap-1 cursor-pointer"
+        className="text-sm font-medium text-[#B8C4D4] hover:text-white transition-colors duration-200 flex items-center gap-1 cursor-pointer"
       >
         {label}
         <motion.svg
@@ -59,13 +59,13 @@ export default function NavDropdown({ label, children }) {
             onMouseEnter={handleEnter}
             onMouseLeave={handleLeave}
           >
-            <div className="bg-white rounded-xl shadow-xl shadow-gray-200/50 border border-gray-100 py-2 min-w-[200px]">
+            <div className="bg-[#101A28] rounded-xl shadow-xl shadow-black/30 border border-[#2A3A4C] py-2 min-w-[200px]">
               {children.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="block px-4 py-2.5 text-sm text-gray-600 hover:text-green-600 hover:bg-green-50 transition-colors duration-150"
+                  className="block px-4 py-2.5 text-sm text-[#B8C4D4] hover:text-[#00C8F8] hover:bg-[#08121E] transition-colors duration-150"
                 >
                   {link.label}
                 </Link>

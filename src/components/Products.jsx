@@ -13,19 +13,19 @@ const GRADIENTS = [
 const BTN_COLORS = ['#1a4a2e', '#0f3d5c', '#3d1f5c']
 
 export default function Products() {
-  const [active, setActive] = useState('aircon')
+  const [active, setActive] = useState('batteries')
 
   return (
-    <section className="py-20 lg:py-28 bg-green-50">
+    <section className="py-20 lg:py-28 bg-[#08121E]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <span className="text-xs font-semibold tracking-[0.2em] text-[#2b8f52] uppercase">
+          <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
             Our Premium Products
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
             High-Quality Solar Products
           </h2>
-          <p className="mt-4 text-base text-gray-600 max-w-xl mx-auto">
+          <p className="mt-4 text-base text-[#B8C4D4] max-w-xl mx-auto">
             Top-tier solar solutions from the world&apos;s leading manufacturers
           </p>
         </div>
@@ -38,8 +38,8 @@ export default function Products() {
               onClick={() => setActive(cat.id)}
               className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200 ${
                 active === cat.id
-                  ? 'bg-[#2b8f52] text-[#fff] shadow-lg shadow-green-500/20'
-                  : 'border border-[#2b8f52] text-gray-600 hover:text-gray-900 hover:border-[#0b3a27] hover:cursor-pointer'
+                  ? 'bg-[#00C8F8] text-[#fff] shadow-lg shadow-[#00C8F8]/20'
+                  : 'border border-[#00C8F8] text-[#B8C4D4] hover:text-white hover:border-[#27E1FF] hover:cursor-pointer'
               }`}
             >
               {cat.label}
@@ -154,10 +154,10 @@ export default function Products() {
                 >
                   <button
                     className="w-full flex items-center justify-center gap-2
-                      bg-white/90 backdrop-blur-sm hover:bg-white
+                      bg-[#101A28]/95 backdrop-blur-sm hover:bg-white
                       text-[13px] font-semibold py-3 rounded-xl
                       transition-all duration-200 hover:scale-[1.02]"
-                    style={{ color: BTN_COLORS[i % BTN_COLORS.length] }}
+                    style={{ color: '#00C8F8'[i % BTN_COLORS.length] }}
                   >
                     Find out more
                     <svg

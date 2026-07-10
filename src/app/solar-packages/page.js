@@ -2,7 +2,7 @@ import CTASection from "@/components/CTASection";
 import PageHero from "@/components/PageHero";
 
 export const metadata = {
-  title: "Solar Packages — Aussieenergreen",
+  title: "Solar Packages — CrestWave Energy",
   description: "Complete solar packages with panels, inverter, and installation included.",
 };
 

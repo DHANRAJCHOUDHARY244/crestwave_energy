@@ -49,12 +49,12 @@ export default function MobileMenu({ close, phone }) {
         initial="hidden"
         animate="visible"
         exit="exit"
-        className="absolute right-0 top-0 bottom-0 w-72 bg-white border-l border-green-200 flex flex-col p-6 shadow-2xl overflow-y-auto"
+        className="absolute right-0 top-0 bottom-0 w-72 bg-[#101A28] border-l border-[#2A3A4C] flex flex-col p-6 shadow-2xl overflow-y-auto"
       >
         <div className="flex justify-end mb-8">
           <button
             onClick={close}
-            className="p-2 text-gray-600 hover:text-gray-900 transition-colors"
+            className="p-2 text-[#B8C4D4] hover:text-white transition-colors"
             aria-label="Close menu"
           >
             <svg
@@ -87,7 +87,7 @@ export default function MobileMenu({ close, phone }) {
                     onClick={() =>
                       setExpanded(expanded === link.label ? null : link.label)
                     }
-                    className="w-full flex items-center justify-between px-4 py-3 text-lg font-medium text-gray-600 hover:text-gray-900 hover:bg-green-100 rounded-xl transition-all duration-200"
+                    className="w-full flex items-center justify-between px-4 py-3 text-lg font-medium text-[#B8C4D4] hover:text-white hover:bg-[#00C8F8]/10 rounded-xl transition-all duration-200"
                   >
                     {link.label}
                     <motion.svg
@@ -113,13 +113,13 @@ export default function MobileMenu({ close, phone }) {
                     transition={{ duration: 0.2 }}
                     className="overflow-hidden"
                   >
-                    <div className="ml-4 pl-4 border-l-2 border-green-200 my-1 space-y-0.5">
+                    <div className="ml-4 pl-4 border-l-2 border-[#2A3A4C] my-1 space-y-0.5">
                       {link.children.map((child) => (
                         <Link
                           key={child.href}
                           href={child.href}
                           onClick={close}
-                          className="block px-4 py-2 text-base text-gray-500 hover:text-green-600 hover:bg-green-50 rounded-lg transition-all duration-150"
+                          className="block px-4 py-2 text-base text-[#7E8B99] hover:text-[#00C8F8] hover:bg-[#08121E] rounded-lg transition-all duration-150"
                         >
                           {child.label}
                         </Link>
@@ -131,7 +131,7 @@ export default function MobileMenu({ close, phone }) {
                 <Link
                   href={link.href}
                   onClick={close}
-                  className="block px-4 py-3 text-lg font-medium text-gray-600 hover:text-gray-900 hover:bg-green-100 rounded-xl transition-all duration-200"
+                  className="block px-4 py-3 text-lg font-medium text-[#B8C4D4] hover:text-white hover:bg-[#00C8F8]/10 rounded-xl transition-all duration-200"
                 >
                   {link.label}
                 </Link>
@@ -140,10 +140,10 @@ export default function MobileMenu({ close, phone }) {
           ))}
         </div>
 
-        <div className="mt-auto flex flex-col gap-4 pt-6 border-t border-green-200">
+        <div className="mt-auto flex flex-col gap-4 pt-6 border-t border-[#2A3A4C]">
           <a
             href={`tel:${phone}`}
-            className="flex items-center gap-2 text-sm font-semibold text-gray-900"
+            className="flex items-center gap-2 text-sm font-semibold text-white"
           >
             <span>📞</span>
             {phone}
@@ -151,7 +151,7 @@ export default function MobileMenu({ close, phone }) {
           <Link
             href="/request-a-quote"
             onClick={close}
-            className="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold rounded-full bg-[#2b8f52] text-white hover:bg-green-400 transition-colors"
+            className="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold rounded-full bg-[#00C8F8] text-white hover:bg-[#009DD9] transition-colors"
           >
             Request a Quote
           </Link>

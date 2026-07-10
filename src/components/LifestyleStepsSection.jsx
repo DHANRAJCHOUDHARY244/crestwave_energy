@@ -15,8 +15,8 @@ const steps = [
     description:
       'Check out your eligibility by filling out the free quote form under specific products.',
     icon: ClipboardCheck,
-    accent: 'bg-green-500',
-    glow: 'from-green-500/20',
+    accent: 'bg-[#101A28]',
+    glow: 'from-[#00C8F8]/20',
   },
   {
     step: 'STEP-2',
@@ -42,8 +42,8 @@ const steps = [
     description:
       'Start saving your bills with 100% energy-efficient products under VEU program.',
     icon: PiggyBank,
-    accent: 'bg-green-600',
-    glow: 'from-green-600/20',
+    accent: 'bg-[#009DD9]',
+    glow: 'from-[#009DD9]/20',
   },
 ]
 
@@ -51,26 +51,26 @@ export default function LifestyleStepsSection() {
   return (
     <section className="relative overflow-hidden py-24 md:py-32">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#0b3d2e] via-[#0d4f38] to-[#0a5a3c]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#08121E] via-[#101A28] to-[#0D1827]" />
 
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.06),transparent_35%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(34,197,94,0.12),transparent_40%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(0,200,248,0.06),transparent_35%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(0,200,248,0.1),transparent_40%)]" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-6 lg:px-10">
         {/* Header */}
         <div className="mb-20 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-green-300">
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-[#27E1FF]">
               Simple Process
             </p>
 
             <h2 className="max-w-[900px] text-4xl font-medium leading-[1.05] tracking-[-0.04em] text-white md:text-5xl lg:text-[64px]">
               Experience a Better Lifestyle in
-              <span className="block text-green-400">4 Easy Steps.</span>
+              <span className="block text-[#27E1FF]">4 Easy Steps.</span>
             </h2>
           </div>
 
-          <button className="group inline-flex h-[60px] items-center justify-center rounded-2xl bg-white px-8 text-base font-semibold text-[#0b3d2e] transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
+          <button className="group inline-flex h-[60px] items-center justify-center rounded-2xl bg-[#101A28] px-8 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
             Know More
             <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
           </button>
@@ -84,10 +84,10 @@ export default function LifestyleStepsSection() {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-white p-8 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_60px_rgba(0,0,0,0.12)]"
+                className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-[#101A28] p-8 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_60px_rgba(0,0,0,0.12)]"
               >
                 {/* Large Step Number */}
-                <div className="absolute right-5 top-2 text-[90px] font-bold leading-none text-green-50">
+                <div className="absolute right-5 top-2 text-[90px] font-bold leading-none text-[#00C8F8]/10">
                   {String(index + 1).padStart(2, '0')}
                 </div>
 
@@ -99,22 +99,22 @@ export default function LifestyleStepsSection() {
                 </div>
 
                 {/* Step */}
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#22c55e]">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#00C8F8]">
                   {item.step}
                 </p>
 
                 {/* Title */}
-                <h3 className="mt-4 text-[30px] font-medium leading-[1.1] tracking-[-0.03em] text-[#1a2e1d]">
+                <h3 className="mt-4 text-[30px] font-medium leading-[1.1] tracking-[-0.03em] text-white">
                   {item.title}
                 </h3>
 
                 {/* Description */}
-                <p className="mt-5 text-[15px] leading-[1.8] text-gray-600">
+                <p className="mt-5 text-[15px] leading-[1.8] text-[#B8C4D4]">
                   {item.description}
                 </p>
 
                 {/* Hover Line */}
-                <div className="mt-8 h-[3px] w-12 rounded-full bg-[#22c55e] transition-all duration-300 group-hover:w-24" />
+                <div className="mt-8 h-[3px] w-12 rounded-full bg-[#00C8F8] transition-all duration-300 group-hover:w-24" />
               </div>
             )
           })}

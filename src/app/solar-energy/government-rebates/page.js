@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { governmentRebates } from "@/data/solar-content";
 
 export const metadata = {
-  title: `Rebates — Aussieenergreen`,
+  title: `Rebates — CrestWave Energy`,
   description: governmentRebates.description,
 };
 

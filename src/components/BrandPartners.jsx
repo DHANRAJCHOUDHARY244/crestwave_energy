@@ -18,7 +18,7 @@ const brands = [
 
 export default function BrandPartners() {
   return (
-    <section className="py-16 lg:py-20 bg-white border-t border-green-100">
+    <section className="py-16 lg:py-20 bg-[#101A28] border-t border-[#2A3A4C]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -27,13 +27,13 @@ export default function BrandPartners() {
           transition={{ duration: 0.5 }}
           className="text-center mb-12"
         >
-          <span className="text-xs font-semibold tracking-[0.2em] text-green-600 uppercase">
+          <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
             Trusted Partners
           </span>
-          <h2 className="mt-2 text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">
+          <h2 className="mt-2 text-3xl sm:text-4xl font-bold text-white tracking-tight">
             Brands We Work With
           </h2>
-          <p className="mt-3 text-gray-500 max-w-lg mx-auto">
+          <p className="mt-3 text-[#7E8B99] max-w-lg mx-auto">
             We partner with the world's leading solar and energy brands to bring
             you the best quality products.
           </p>
@@ -49,14 +49,14 @@ export default function BrandPartners() {
               transition={{ duration: 0.3, delay: i * 0.05 }}
               className="group"
             >
-              <div className="aspect-[3/2] rounded-xl bg-green-50/50 border border-green-100 flex items-center justify-center p-4 hover:border-green-300 hover:shadow-sm transition-all duration-300">
+              <div className="aspect-[3/2] rounded-xl bg-[#fff] border border-[#2A3A4C] flex items-center justify-center p-4 hover:border-[#2A3A4C] hover:shadow-sm transition-all duration-300">
                 <img
                   src={brand.logo}
                   alt={brand.name}
                   className="max-w-full max-h-full object-contain  transition-all duration-300"
                 />
               </div>
-              <p className="text-xs text-center text-gray-400 mt-2 group-hover:text-gray-600 transition-colors">
+              <p className="text-xs text-center text-[#7E8B99] mt-2 group-hover:text-[#B8C4D4] transition-colors">
                 {brand.name}
               </p>
             </motion.div>

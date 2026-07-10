@@ -2,7 +2,7 @@ import ResourcePage from "@/components/ResourcePage";
 import { solarPanelsHub } from "@/data/solar-content";
 
 export const metadata = {
-  title: "Solar Panels — Aussieenergreen",
+  title: "Solar Panels — CrestWave Energy",
   description: "Premium solar panel solutions for residential and commercial properties.",
 };
 
