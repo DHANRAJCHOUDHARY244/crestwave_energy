@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 export default function ContactForm() {
   return (
     <motion.form
-      action="https://formsubmit.co/leads@aussieenergreen.com.au"
+      action="https://formsubmit.co/leads@crestwaveenergy.com.au"
       method="POST"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
@@ -28,7 +28,7 @@ export default function ContactForm() {
       <input
         type="hidden"
         name="_next"
-        value="https://aussieenergreen.com.au/thank-you"
+        value="https://crestwaveenergy.com.au/thank-you"
       />
 
       <div className="grid gap-4 mb-4 sm:grid-cols-2">

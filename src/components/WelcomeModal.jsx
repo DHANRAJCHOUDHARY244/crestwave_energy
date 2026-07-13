@@ -88,7 +88,7 @@ export default function WelcomeModal() {
 
             {/* Form */}
             <form
-              action="https://formsubmit.co/leads@aussieenergreen.com.au"
+              action="https://formsubmit.co/leads@crestwaveenergy.com.au"
               method="POST"
               className="space-y-4 p-6 sm:p-8"
             >
@@ -106,7 +106,7 @@ export default function WelcomeModal() {
               <input
                 type="hidden"
                 name="_next"
-                value="https://aussieenergreen.com.au/thank-you"
+                value="https://crestwaveenergy.com.au/thank-you"
               />
 
               <div className="flex flex-col gap-3 sm:flex-row">

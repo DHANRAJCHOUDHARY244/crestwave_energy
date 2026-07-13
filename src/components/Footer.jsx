@@ -51,11 +51,11 @@ export default function Footer() {
                 {phone}
               </a>
               <a
-                href="mailto:info@aussieenergreen.com.au"
+                href="mailto:info@crestwaveenergy.com.au"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#00C8F8] hover:text-[#00C8F8] transition-colors"
               >
                 <Mail size={16} />
-                info@aussieenergreen.com.au
+                info@crestwaveenergy.com.au
               </a>
             </div>
             <div className="mt-3 text-sm text-[#7E8B99] leading-relaxed">

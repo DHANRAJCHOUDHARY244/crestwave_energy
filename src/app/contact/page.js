@@ -17,8 +17,8 @@ const info = [
   {
     icon: '📧',
     title: 'Email',
-    value: 'info@aussieenergreen.com.au',
-    href: 'mailto:info@aussieenergreen.com.au',
+    value: 'info@crestwaveenergy.com.au',
+    href: 'mailto:info@crestwaveenergy.com.au',
   },
   {
     icon: '📍',

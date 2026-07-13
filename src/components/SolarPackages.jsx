@@ -21,7 +21,7 @@ export default function SolarPackages() {
           <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
             Explore Our Solar Packages
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-[#00C8F8] tracking-tight">
             Power your home with CrestWave Energy solar packages!
           </h2>
         </div>

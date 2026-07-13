@@ -44,7 +44,7 @@ export function WhyChooseUs() {
             <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
               Why Choose Us
             </span>
-            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-[#00C8F8] tracking-tight">
               Why To Choose CrestWave Energy ?
             </h2>
             <p className="mt-6 text-base text-[#B8C4D4] leading-relaxed max-w-lg">

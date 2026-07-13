@@ -13,16 +13,16 @@ export const navLinks = [
       },
     ],
   },
-  {
-    label: 'Solar Packages',
-    children: [
-      { label: '6.6kW Solar Package', href: '/solar-packages/6-6kw' },
-      { label: '10kW Solar Package', href: '/solar-packages/10kw' },
-      { label: '13.2kW Solar Package', href: '/solar-packages/13-2kw' },
-    ],
-  },
+  // {
+  //   label: 'Solar Packages',
+  //   children: [
+  //     { label: '6.6kW Solar Package', href: '/solar-packages/6-6kw' },
+  //     { label: '10kW Solar Package', href: '/solar-packages/10kw' },
+  //     { label: '13.2kW Solar Package', href: '/solar-packages/13-2kw' },
+  //   ],
+  // },
   { label: 'Product', href: '/our-product' },
-  { label: 'Blog', href: '/blog' },
+  // { label: 'Blog', href: '/blog' },
 ]
 
 export const phone = '+61466930804'

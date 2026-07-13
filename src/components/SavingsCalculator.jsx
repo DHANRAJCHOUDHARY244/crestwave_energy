@@ -18,7 +18,7 @@ export default function SavingsCalculator() {
           <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase mb-4">
             <span>💰</span> Save Money
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#00C8F8] tracking-tight">
             You could save ${tenYearSavings} in 10 years.
           </h2>
         </div>

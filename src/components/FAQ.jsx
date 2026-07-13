@@ -51,7 +51,7 @@ export default function FAQ() {
           <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
             FAQ
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-[#00C8F8] tracking-tight">
             Frequently Asked Questions
           </h2>
           <p className="mt-4 text-base text-[#B8C4D4]">
