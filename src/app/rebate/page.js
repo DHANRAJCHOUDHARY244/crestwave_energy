@@ -3,10 +3,30 @@
 import { useState, useMemo } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
-  Search, ChevronDown, Shield, BadgeCheck, Phone, ArrowRight,
-  PiggyBank, CreditCard, Wrench, Sun, Battery, Zap, Car,
-  Thermometer, Wind, Building2, MapPin, Factory, Star,
-  FileCheck, Users, BookOpen, HeadphonesIcon, Award
+  Search,
+  ChevronDown,
+  Shield,
+  BadgeCheck,
+  Phone,
+  ArrowRight,
+  PiggyBank,
+  CreditCard,
+  Wrench,
+  Sun,
+  Battery,
+  Zap,
+  Car,
+  Thermometer,
+  Wind,
+  Building2,
+  MapPin,
+  Factory,
+  Star,
+  FileCheck,
+  Users,
+  BookOpen,
+  HeadphonesIcon,
+  Award,
 } from 'lucide-react'
 import Link from 'next/link'
 import CTASection from '@/components/CTASection'
@@ -17,7 +37,7 @@ const categoryIcons = {
   'Installation Process': Wrench,
   'Solar Panels': Sun,
   'Solar Batteries': Battery,
-  'Inverters': Zap,
+  Inverters: Zap,
   'EV Chargers': Car,
   'Heat Pumps': Thermometer,
   'Air Conditioning': Wind,
@@ -158,18 +178,32 @@ const sections = [
     id: 'areas',
     title: 'Service Areas',
     items: [
-      'ACT', 'Canberra',
-      'NSW', 'Sydney', 'Newcastle', 'Wollongong',
-      'Melbourne', 'Victoria',
+      'ACT',
+      'Canberra',
+      'NSW',
+      'Sydney',
+      'Newcastle',
+      'Wollongong',
+      'Melbourne',
+      'Victoria',
     ],
   },
   {
     id: 'brands',
     title: 'Brands We Install',
     items: [
-      'FoxESS', 'Sungrow', 'Sigenergy', 'GoodWe',
-      'Alpha ESS', 'Sofar', 'Dyness', 'Pylontech',
-      'Jinko', 'Trina', 'JA Solar', 'Canadian Solar',
+      'FoxESS',
+      'Sungrow',
+      'Sigenergy',
+      'GoodWe',
+      'Alpha ESS',
+      'Sofar',
+      'Dyness',
+      'Pylontech',
+      'Jinko',
+      'Trina',
+      'JA Solar',
+      'Canadian Solar',
     ],
   },
   {
@@ -362,12 +396,12 @@ export default function RebatePage() {
                         <div className="px-6 pb-5 border-t border-[#2A3A4C]">
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 pt-4">
                             {section.items.map((item) => (
-                              <Link
+                              <div
                                 key={item}
-                                href={`/rebate/${section.id}#${item
-                                  .toLowerCase()
-                                  .replace(/[^a-z0-9]+/g, '-')
-                                  .replace(/(^-|-$)/g, '')}`}
+                                // href={`/rebate/${section.id}#${item
+                                //   .toLowerCase()
+                                //   .replace(/[^a-z0-9]+/g, '-')
+                                //   .replace(/(^-|-$)/g, '')}`}
                                 className="group flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-[#00C8F8]/5 transition-colors"
                               >
                                 <ArrowRight
@@ -377,7 +411,23 @@ export default function RebatePage() {
                                 <span className="text-sm text-[#B0BEC5] group-hover:text-white transition-colors">
                                   {item}
                                 </span>
-                              </Link>
+                              </div>
+                              // <Link
+                              //   key={item}
+                              //   href={`/rebate/${section.id}#${item
+                              //     .toLowerCase()
+                              //     .replace(/[^a-z0-9]+/g, '-')
+                              //     .replace(/(^-|-$)/g, '')}`}
+                              //   className="group flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-[#00C8F8]/5 transition-colors"
+                              // >
+                              //   <ArrowRight
+                              //     size={14}
+                              //     className="text-[#00C8F8] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all flex-shrink-0"
+                              //   />
+                              //   <span className="text-sm text-[#B0BEC5] group-hover:text-white transition-colors">
+                              //     {item}
+                              //   </span>
+                              // </Link>
                             ))}
                           </div>
                         </div>
