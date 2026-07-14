@@ -16,7 +16,7 @@ import LifestyleStepsSection from '@/components/LifestyleStepsSection'
 export default function Home() {
   return (
     <>
-      {/* <WelcomeModal /> */}
+      <WelcomeModal />
       <Hero />
       <Products />
       <WhyChooseUs />

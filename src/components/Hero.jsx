@@ -39,7 +39,7 @@ export default function Hero() {
     <section className="pt-20">
       {/* Slides Section — 60vh, full width */}
       <div className="relative w-full h-[60vh] overflow-hidden">
-        <AnimatePresence mode="wait">
+        <AnimatePresence>
           <motion.div
             key={current}
             initial={{ opacity: 0 }}
@@ -180,8 +180,8 @@ export default function Hero() {
             CEC Approved
           </div>
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />
-            25 Year Warranty
+            <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />5 Year
+            Warranty
           </div>
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />

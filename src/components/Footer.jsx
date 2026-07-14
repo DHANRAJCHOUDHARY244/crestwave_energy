@@ -12,14 +12,14 @@ const footerLinks = {
   ],
   Company: [
     { label: 'About Us', href: '/about-us' },
-    { label: 'Blog', href: '/blog' },
+    // { label: 'Blog', href: '/blog' },
     { label: 'Careers', href: '/about-us' },
     { label: 'Contact', href: '/contact-us' },
   ],
   Support: [
     { label: 'FAQ', href: '/resources' },
     { label: 'Warranty', href: '/resources' },
-    { label: 'Rebates', href: '/resources' },
+    { label: 'Rebates', href: '/rebate' },
     { label: 'Service Areas', href: '/contact-us' },
   ],
 }

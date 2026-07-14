@@ -2,17 +2,17 @@ export const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about-us' },
   { label: 'Solar Batteries', href: '/solar-battery' },
-  {
-    label: 'Solar Panels',
-    children: [
-      { label: 'Residential Solar Panels', href: '/solar-panels/residential' },
-      { label: 'Commercial Solar Panels', href: '/solar-panels/commercial' },
-      {
-        label: 'Solar Battery Storage',
-        href: '/our-product/residential-solar-battery',
-      },
-    ],
-  },
+  // {
+  //   label: 'Solar Panels',
+  //   children: [
+  //     { label: 'Residential Solar Panels', href: '/solar-panels/residential' },
+  //     { label: 'Commercial Solar Panels', href: '/solar-panels/commercial' },
+  //     {
+  //       label: 'Solar Battery Storage',
+  //       href: '/our-product/residential-solar-battery',
+  //     },
+  //   ],
+  // },
   // {
   //   label: 'Solar Packages',
   //   children: [

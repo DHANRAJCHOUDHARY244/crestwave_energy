@@ -3,17 +3,22 @@
 import { motion } from 'framer-motion'
 
 const brands = [
-  { name: 'AE Solar', logo: '/AESolar_logo.jpeg' },
-  { name: 'Alpha ESS', logo: '/AlphaEss_logo.jpeg' },
-  { name: 'Anker', logo: '/Anker_logo.jpeg' },
-  { name: 'Antalis', logo: '/Antalis_img.jpeg' },
-  { name: 'Canadian Solar', logo: '/Canadian_Solar_logo.jpeg' },
   { name: 'Fox ESS', logo: '/FoxESS_logo.jpeg' },
   { name: 'GoodWe', logo: '/Goodwe_logo.jpeg' },
-  { name: 'JA Solar', logo: '/Jasolar_logo.jpeg' },
+  { name: 'Growwatt', logo: '/growwatt_logo.png' },
+  { name: 'Sofar', logo: '/sofar_logo.png' },
+  { name: 'Pylontech', logo: '/pylontech_logo.png' },
+  { name: 'Tesla', logo: '/tesla_logo.png' },
+  { name: 'Neovolt', logo: '/neovolt_logo.png' },
+  { name: 'Anker Solis', logo: '/Anker_logo.jpeg' },
+  { name: 'Solax', logo: '/solax_logo.jpeg' },
+  { name: 'Hiconics', logo: '/hiconics_logo.png' },
+  { name: 'Alpha ESS', logo: '/AlphaEss_logo.jpeg' },
+  { name: 'Longii', logo: '/longii_logo.png' },
+  { name: 'Suntech', logo: '/suntech_logo.png' },
   { name: 'Jinko Solar', logo: '/Jinko_Solar_logo.jpeg' },
-  { name: 'Panasonic', logo: '/Panasonic_logo.jpg' },
-  { name: 'Sungrow', logo: '/Sungrow_logo.jpeg' },
+  { name: 'Hanersun', logo: '/hanersun_logo.jpeg' },
+  { name: 'Canadian Solar', logo: '/Canadian_Solar_logo.jpeg' },
 ]
 
 export default function BrandPartners() {
@@ -34,7 +39,7 @@ export default function BrandPartners() {
             Brands We Work With
           </h2>
           <p className="mt-3 text-[#7E8B99] max-w-lg mx-auto">
-            We partner with the world's leading solar and energy brands to bring
+            We partner with the worlds leading solar and energy brands to bring
             you the best quality products.
           </p>
         </motion.div>

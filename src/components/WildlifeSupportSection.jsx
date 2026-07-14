@@ -25,8 +25,9 @@ export default function WildlifeSupportSection() {
         />
       </svg>
 
-      <div className="relative z-10 mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-[7fr_5fr] lg:px-10">
-        <div className="relative">
+      <div className="relative z-10 mx-auto  max-w-[1280px] flex items-center gap-12 px-6 justify-center lg:px-10 text-center">
+        {/* <div className="relative z-10 mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-[7fr_5fr] lg:px-10"> */}
+        {/* <div className="relative">
           <div className="group relative overflow-hidden rounded-[32px] border border-[#2A3A4C] bg-[#101A28] shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
             <div className="relative aspect-[16/10]">
               <iframe
@@ -41,16 +42,15 @@ export default function WildlifeSupportSection() {
             </div>
           </div>
 
-          {/* Bottom Floating Pill */}
           <div className="mt-5 flex justify-center">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#2A3A4C] bg-[#101A28] px-6 py-4 text-sm text-[#B8C4D4] shadow-sm">
               <span>🐢</span>
               Supporting marine life rescue and rehabilitation
             </div>
           </div>
-        </div>
+        </div> */}
 
-        <div className="relative">
+        <div className="relative flex flex-col items-center justify-center ">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#2A3A4C] bg-[#00C8F8]/10 px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#00C8F8]">
             🌊 Proudly Supporting
           </div>
@@ -63,11 +63,11 @@ export default function WildlifeSupportSection() {
           </h2>
 
           <p className="mt-6 max-w-[620px] text-[15px] leading-[1.8] text-[#B8C4D4]">
-            At CrestWave Energy, we believe in a cleaner, greener future—not just
-            for people, but for our planet and its wildlife. That is why we are
-            proudly supporting Coffs Coast Wildlife Sanctuary, helping rescue
-            and rehabilitate incredible marine creatures like Coco, the sea
-            turtle.
+            At CrestWave Energy, we believe in a cleaner, greener future—not
+            just for people, but for our planet and its wildlife. That is why we
+            are proudly supporting Coffs Coast Wildlife Sanctuary, helping
+            rescue and rehabilitate incredible marine creatures like Coco, the
+            sea turtle.
           </p>
 
           <div className="relative mt-8 overflow-hidden rounded-[24px] border border-[#2A3A4C] bg-[#101A28] p-6 shadow-md">
@@ -79,7 +79,7 @@ export default function WildlifeSupportSection() {
             </p>
           </div>
 
-          <div className="mt-8 flex flex-col items-start gap-5">
+          <div className="mt-8 flex flex-col items-center gap-5">
             <button className="group inline-flex items-center gap-2 rounded-full bg-[#00C8F8] px-7 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(0,200,248,0.25)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#009DD9] hover:shadow-[0_15px_50px_rgba(0,200,248,0.35)]">
               Join Our Mission
               <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />

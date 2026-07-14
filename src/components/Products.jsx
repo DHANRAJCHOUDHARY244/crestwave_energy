@@ -48,7 +48,7 @@ export default function Products() {
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          <AnimatePresence mode="wait">
+          <AnimatePresence>
             {products[active].map((product, i) => (
               <motion.div
                 key={product.name}
@@ -96,14 +96,14 @@ export default function Products() {
                 <div className="absolute top-0 left-0 right-0 p-5 z-10">
                   <span
                     className="inline-block text-[10px] font-semibold uppercase tracking-widest
-                    text-white/65 bg-white/10 border border-white/25 rounded-full px-2.5 py-1 mb-3"
+                    text-[#000] bg-white/10 border border-[#000] rounded-full px-2.5 py-1 mb-3"
                   >
                     {product.category ?? 'Product'}
                   </span>
-                  <h3 className="text-[20px] font-bold text-white leading-snug mb-1">
+                  <h3 className="text-[20px] font-bold text-[#000] leading-snug mb-1">
                     {product.name}
                   </h3>
-                  <p className="text-[12px] text-white/65 leading-relaxed">
+                  <p className="text-[12px] text-[#000] leading-relaxed">
                     {product.description}
                   </p>
                 </div>

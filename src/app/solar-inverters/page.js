@@ -20,7 +20,7 @@ const sections = [
     brands: [
       {
         name: 'Jinko',
-        desc: 'Tier 1 panels, industry-leading 25-year warranty.',
+        desc: 'Tier 1 panels, industry-leading 5 year warranty.',
       },
       {
         name: 'Canadian Solar',

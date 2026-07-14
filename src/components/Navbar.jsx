@@ -14,9 +14,9 @@ import { Phone } from 'lucide-react'
 
 function CallPulse() {
   return (
-    <div className="relative flex items-center justify-center w-20 h-20">
+    <div className="relative flex items-center justify-center w-6 h-6">
       {/* OUTER LIGHT PINK GLOW */}
-      <motion.div
+      {/* <motion.div
         className="absolute rounded-full bg-[#00C8F8]/30"
         style={{
           width: 80,
@@ -32,10 +32,10 @@ function CallPulse() {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-      />
+      /> */}
 
       {/* PINK RING */}
-      <motion.div
+      {/* <motion.div
         className="absolute rounded-full border-[10px] border-[#00C8F8]"
         style={{
           width: 70,
@@ -49,10 +49,10 @@ function CallPulse() {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-      />
+      /> */}
 
       {/* CENTER BUTTON */}
-      <motion.div
+      {/* <motion.div
         className="relative z-10 flex items-center justify-center rounded-full bg-[#00C8F8]"
         style={{
           width: 42,
@@ -68,13 +68,13 @@ function CallPulse() {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-      >
-        <Phone
-          size={18}
-          strokeWidth={3.5}
-          className="text-white fill-white rotate-[12deg]"
-        />
-      </motion.div>
+      > */}
+      <Phone
+        size={18}
+        strokeWidth={3.5}
+        className="text-white fill-white rotate-[12deg]"
+      />
+      {/* </motion.div> */}
     </div>
   )
 }

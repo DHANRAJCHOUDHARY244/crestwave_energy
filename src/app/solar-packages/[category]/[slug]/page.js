@@ -1,7 +1,15 @@
 import { residentialSystems, commercialSystems } from '@/data/solar-content'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { CheckCircle, ArrowRight, Sun, Banknote, Clock, Ruler, Zap } from 'lucide-react'
+import {
+  CheckCircle,
+  ArrowRight,
+  Sun,
+  Banknote,
+  Clock,
+  Ruler,
+  Zap,
+} from 'lucide-react'
 
 const systems = {
   residential: residentialSystems,
@@ -49,14 +57,16 @@ function findSystem(category, slug) {
       payback: '3–5 years',
       inverter: 'Custom recommendation',
       roofSpace: 'Site assessed',
-      bestFor: 'Homes with unique roof layouts, shading challenges, or specific energy goals. We design a system around your exact needs.',
+      bestFor:
+        'Homes with unique roof layouts, shading challenges, or specific energy goals. We design a system around your exact needs.',
       features: [
         'Fully custom system design based on your roof',
         'Detailed shading analysis and production modelling',
         'Choose your preferred panel and inverter brands',
         'Scalable design — add battery or EV charging',
       ],
-      image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80',
+      image:
+        'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80',
     }
   }
   if (category === 'commercial' && slug === 'installation') {
@@ -69,24 +79,28 @@ function findSystem(category, slug) {
       payback: '2–4 years typical',
       inverter: 'Commercial-grade',
       roofSpace: 'Full site assessment',
-      bestFor: 'Businesses requiring a fully managed commercial solar installation — from engineering and council approval through to grid connection and commissioning.',
+      bestFor:
+        'Businesses requiring a fully managed commercial solar installation — from engineering and council approval through to grid connection and commissioning.',
       features: [
         'End-to-end project management',
         'Structural engineering and council approvals handled',
         'Commercial-grade mounting and electrical systems',
         'Performance monitoring and maintenance plans',
       ],
-      image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
+      image:
+        'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
     }
   }
 
   const list = systems[category]
   if (!list) return null
 
-  return list.find((s) => {
-    const sSlug = s.size.toLowerCase().replace('.', '-').replace('kw', 'kw')
-    return sSlug === slug
-  }) || null
+  return (
+    list.find((s) => {
+      const sSlug = s.size.toLowerCase().replace('.', '-').replace('kw', 'kw')
+      return sSlug === slug
+    }) || null
+  )
 }
 
 export default async function PackagePage({ params }) {
@@ -112,7 +126,9 @@ export default async function PackagePage({ params }) {
           </span>
           <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight">
             {system.size}{' '}
-            <span className="text-[#27E1FF]">{titles[category]} Solar System</span>
+            <span className="text-[#27E1FF]">
+              {titles[category]} Solar System
+            </span>
           </h1>
           <p className="mt-4 text-lg text-[#B8C4D4] max-w-2xl mx-auto">
             {system.bestFor}
@@ -135,22 +151,39 @@ export default async function PackagePage({ params }) {
                 {system.price}
               </p>
               <p className="mt-1 text-sm text-[#7E8B99]">
-                {category === 'commercial' ? 'Before tax incentives & instant asset write-off' : 'After government rebates'}
+                {category === 'commercial'
+                  ? 'Before tax incentives & instant asset write-off'
+                  : 'After government rebates'}
               </p>
 
               <div className="mt-10 grid grid-cols-2 gap-4">
                 {[
                   { icon: Sun, label: 'Panels', value: system.panels },
-                  { icon: Zap, label: 'Daily Output', value: system.dailyOutput },
-                  { icon: Banknote, label: 'Annual Savings', value: system.annualSavings },
+                  {
+                    icon: Zap,
+                    label: 'Daily Output',
+                    value: system.dailyOutput,
+                  },
+                  {
+                    icon: Banknote,
+                    label: 'Annual Savings',
+                    value: system.annualSavings,
+                  },
                   { icon: Clock, label: 'Payback', value: system.payback },
                   { icon: Zap, label: 'Inverter', value: system.inverter },
                   { icon: Ruler, label: 'Roof Space', value: system.roofSpace },
                 ].map((stat) => (
-                  <div key={stat.label} className="bg-[#08121E]/50 rounded-xl p-4">
+                  <div
+                    key={stat.label}
+                    className="bg-[#08121E]/50 rounded-xl p-4"
+                  >
                     <stat.icon className="h-5 w-5 text-[#00C8F8]/100 mb-2" />
-                    <p className="text-xs text-[#7E8B99] mb-0.5">{stat.label}</p>
-                    <p className="text-sm font-semibold text-white">{stat.value}</p>
+                    <p className="text-xs text-[#7E8B99] mb-0.5">
+                      {stat.label}
+                    </p>
+                    <p className="text-sm font-semibold text-white">
+                      {stat.value}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -164,7 +197,10 @@ export default async function PackagePage({ params }) {
               />
               <div className="mt-8 space-y-3">
                 {system.features.map((f, j) => (
-                  <div key={j} className="flex items-start gap-3 text-sm text-[#B8C4D4]">
+                  <div
+                    key={j}
+                    className="flex items-start gap-3 text-sm text-[#B8C4D4]"
+                  >
                     <CheckCircle className="h-5 w-5 text-[#00C8F8]/100 shrink-0 mt-0.5" />
                     <span>{f}</span>
                   </div>
@@ -189,15 +225,32 @@ export default async function PackagePage({ params }) {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { title: 'Premium Panels', desc: 'Tier-1 solar panels with 25-year performance warranty' },
-              { title: 'Quality Inverter', desc: `${system.inverter} with WiFi monitoring and 10-year warranty` },
-              { title: 'Full Installation', desc: 'CEC-accredited installation with 5-year workmanship warranty' },
-              { title: 'Grid Connection', desc: 'All paperwork, metering, and grid connection handled for you' },
+              {
+                title: 'Premium Panels',
+                desc: 'Tier-1 solar panels with 5 year performance warranty',
+              },
+              {
+                title: 'Quality Inverter',
+                desc: `${system.inverter} with WiFi monitoring and 5 year warranty`,
+              },
+              {
+                title: 'Full Installation',
+                desc: 'CEC-accredited installation with 5 year workmanship warranty',
+              },
+              {
+                title: 'Grid Connection',
+                desc: 'All paperwork, metering, and grid connection handled for you',
+              },
             ].map((inc, i) => (
-              <div key={i} className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]">
+              <div
+                key={i}
+                className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]"
+              >
                 <CheckCircle className="h-6 w-6 text-[#00C8F8]/100 mb-3" />
                 <h4 className="font-semibold text-white mb-2">{inc.title}</h4>
-                <p className="text-sm text-[#B8C4D4] leading-relaxed">{inc.desc}</p>
+                <p className="text-sm text-[#B8C4D4] leading-relaxed">
+                  {inc.desc}
+                </p>
               </div>
             ))}
           </div>
@@ -208,21 +261,43 @@ export default async function PackagePage({ params }) {
       <section className="py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-xs font-semibold tracking-[0.15em] text-[#00C8F8]/100 uppercase">FAQ</span>
+            <span className="text-xs font-semibold tracking-[0.15em] text-[#00C8F8]/100 uppercase">
+              FAQ
+            </span>
             <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Common Questions
             </h2>
           </div>
           <div className="space-y-4">
             {[
-              { q: 'How long does installation take?', a: category === 'commercial' ? 'Commercial installations typically take 3–7 days depending on system size and site complexity.' : 'Most residential installations are completed in a single day.' },
-              { q: 'What warranties are included?', a: '25-year panel performance warranty, 10-year inverter warranty, and 5-year workmanship warranty on installation.' },
-              { q: 'Are government rebates available?', a: `Yes — federal STCs reduce the upfront cost. ${category === 'commercial' ? 'Businesses also benefit from the instant asset write-off.' : 'Additional state rebates may apply in VIC, NSW, SA, and ACT.'}` },
-              { q: 'Can I add a battery later?', a: 'Yes — all our systems are battery-ready. You can add storage anytime without replacing your inverter.' },
+              {
+                q: 'How long does installation take?',
+                a:
+                  category === 'commercial'
+                    ? 'Commercial installations typically take 3–7 days depending on system size and site complexity.'
+                    : 'Most residential installations are completed in a single day.',
+              },
+              {
+                q: 'What warranties are included?',
+                a: '5 year panel performance warranty, 5 year inverter warranty, and 5 year workmanship warranty on installation.',
+              },
+              {
+                q: 'Are government rebates available?',
+                a: `Yes — federal STCs reduce the upfront cost. ${category === 'commercial' ? 'Businesses also benefit from the instant asset write-off.' : 'Additional state rebates may apply in VIC, NSW, SA, and ACT.'}`,
+              },
+              {
+                q: 'Can I add a battery later?',
+                a: 'Yes — all our systems are battery-ready. You can add storage anytime without replacing your inverter.',
+              },
             ].map((faq, i) => (
-              <div key={i} className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]">
+              <div
+                key={i}
+                className="rounded-2xl bg-[#101A28] p-6 shadow-sm ring-1 ring-[#2A3A4C]"
+              >
                 <h3 className="text-base font-semibold text-white">{faq.q}</h3>
-                <p className="mt-2 text-sm text-[#B8C4D4] leading-relaxed">{faq.a}</p>
+                <p className="mt-2 text-sm text-[#B8C4D4] leading-relaxed">
+                  {faq.a}
+                </p>
               </div>
             ))}
           </div>

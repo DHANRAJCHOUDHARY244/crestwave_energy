@@ -32,7 +32,7 @@ export default function FeatureGrid() {
 
 export function WhyChooseUs() {
   return (
-    <section className="py-20 lg:py-28 bg-white">
+    <section className="py-20 lg:py-28 bg-[#08121e]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-16">
           <motion.div

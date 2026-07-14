@@ -66,7 +66,7 @@ export default function WelcomeModal() {
             {/* Hero */}
             <div className="relative h-40 overflow-hidden rounded-t-2xl sm:h-48">
               <img
-                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80"
+                src="/Logo_Blue/battery_banner.jpg"
                 alt="Solar Panels"
                 className="absolute inset-0 h-full w-full object-cover"
               />

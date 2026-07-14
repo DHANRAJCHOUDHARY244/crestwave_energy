@@ -73,7 +73,7 @@ const sections = [
       },
       {
         name: 'LG Chem',
-        desc: 'Compact, high-density lithium with 10-year warranty.',
+        desc: 'Compact, high-density lithium with 5 year warranty.',
       },
     ],
   },
@@ -206,13 +206,13 @@ function SliderSection({ heading, product, brands }) {
                   <div className="absolute top-[-60%] left-[-60%] w-[60%] h-[200%] -skew-x-12 bg-gradient-to-r from-transparent via-white/[0.18] to-transparent -translate-x-full group-hover:translate-x-[400%] transition-transform duration-700 ease-in-out" />
                 </div>
                 <div className="absolute top-0 left-0 right-0 p-5 z-10">
-                  <span className="inline-block text-[10px] font-semibold uppercase tracking-widest text-white/65 bg-white/10 border border-white/25 rounded-full px-2.5 py-1 mb-3">
+                  <span className="inline-block text-[10px] font-semibold uppercase tracking-widest text-white/25 bg-white/10 border border-white/25 rounded-full px-2.5 py-1 mb-3">
                     {brand.name}
                   </span>
-                  <h3 className="text-[20px] font-bold text-white leading-snug mb-1">
+                  <h3 className="text-[20px] font-bold text-white/25 leading-snug mb-1">
                     {brand.name} - {product.name}
                   </h3>
-                  <p className="text-[12px] text-white/65 leading-relaxed">
+                  <p className="text-[12px] text-white/25 leading-relaxed">
                     {brand.desc}
                   </p>
                 </div>

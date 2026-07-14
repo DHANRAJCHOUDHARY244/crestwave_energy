@@ -9,7 +9,7 @@ export const products = {
   batteries: [
     {
       name: 'Fox',
-      specs: '5kWh–20kWh | 10 Year Warranty',
+      specs: '5kWh–20kWh | 5 Year Warranty',
       description:
         'High-voltage battery storage with intelligent energy management and blackout protection.',
       video: '/animation_c1/Battery/fox battery_1.mp4',
@@ -34,7 +34,7 @@ export const products = {
   solar: [
     {
       name: 'Residential',
-      specs: '6.6kW–13.2kW | 25 Year Warranty',
+      specs: '6.6kW–13.2kW | 5 Year Warranty',
       description:
         'Complete home solar systems with Tier 1 panels and smart WiFi inverters. Save up to $2,500/year.',
       video: '/animation_c1/Solar Inverters/solar Residential.mp4',

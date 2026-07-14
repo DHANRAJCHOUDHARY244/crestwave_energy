@@ -59,7 +59,7 @@ export default function BlogPage() {
       {/* Blog Grid */}
       <section className="py-16 lg:py-20 bg-[#08121E]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <AnimatePresence mode="wait">
+          <AnimatePresence>
             <motion.div
               key={page}
               initial={{ opacity: 0, y: 16 }}

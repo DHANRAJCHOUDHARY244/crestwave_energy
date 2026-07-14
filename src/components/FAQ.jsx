@@ -48,13 +48,13 @@ export default function FAQ() {
     <section className="py-20 lg:py-28 bg-white">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="text-xs font-semibold tracking-[0.2em] text-[#00C8F8] uppercase">
+          <span className="text-xs font-semibold tracking-[0.2em] text-[#000] uppercase">
             FAQ
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-[#00C8F8] tracking-tight">
             Frequently Asked Questions
           </h2>
-          <p className="mt-4 text-base text-[#B8C4D4]">
+          <p className="mt-4 text-base text-[#6f6f6f]">
             Everything you need to know about going solar with CrestWave Energy.
           </p>
         </div>
