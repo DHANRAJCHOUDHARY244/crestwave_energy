@@ -65,7 +65,7 @@ export default function Footer() {
             <div className="flex items-center gap-4 mt-4">
               <a
                 href="https://www.facebook.com/crestwave-energy/"
-                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
+                className="text-[#7E8B99] bg-[#fff] p-1 rounded-sm hover:opacity-80 transition-opacity"
                 aria-label="Facebook"
               >
                 <Image
@@ -77,7 +77,7 @@ export default function Footer() {
               </a>
               <a
                 href="https://instagram.com/crestwave-energy"
-                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
+                className="text-[#7E8B99] bg-[#fff] p-1 rounded-sm hover:opacity-80 transition-opacity"
                 aria-label="Instagram"
               >
                 <Image
@@ -89,7 +89,7 @@ export default function Footer() {
               </a>
               <a
                 href="https://x.com/crestwave-energy"
-                className="text-[#7E8B99] hover:opacity-80 transition-opacity"
+                className="text-[#7E8B99] bg-[#fff] p-1 rounded-sm hover:opacity-80 transition-opacity"
                 aria-label="Twitter"
               >
                 <Image
