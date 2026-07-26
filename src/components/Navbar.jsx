@@ -108,7 +108,7 @@ export default function Navbar() {
         <nav className="mx-auto max-w-7xl flex items-center justify-between px-4 sm:px-6 lg:px-8 h-16 lg:h-20">
           <Link href="/" className="flex items-center gap-2 shrink-0">
             <Image
-              src="/Logo_Blue/transp/4.png"
+              src="/Logo_Blue/png.png"
               alt="CrestWave Energy"
               width={160}
               height={40}
