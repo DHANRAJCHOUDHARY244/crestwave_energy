@@ -2,14 +2,12 @@
 
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 
-const slides = [
-  '/Logo_Blue/main_banner1.jpg',
-  '/Logo_Blue/main_banner2.jpg',
-  '/Logo_Blue/main_banner3.jpg',
-  '/Logo_Blue/main_banner4.jpg',
+const slidesVideos = [
+  '/home_videos/home_1.mp4',
+  '/home_videos/home_2.mp4',
+  '/home_videos/home_3.mp4',
 ]
 
 const fadeUp = {
@@ -24,14 +22,18 @@ const fadeUp = {
 export default function Hero() {
   const [current, setCurrent] = useState(0)
 
-  const next = useCallback(() => setCurrent((p) => (p + 1) % slides.length), [])
+  const next = useCallback(
+    () => setCurrent((p) => (p + 1) % slidesVideos.length),
+    [],
+  )
   const prev = useCallback(
-    () => setCurrent((p) => (p - 1 + slides.length) % slides.length),
+    () =>
+      setCurrent((p) => (p - 1 + slidesVideos.length) % slidesVideos.length),
     [],
   )
 
   useEffect(() => {
-    const t = setInterval(next, 3000)
+    const t = setInterval(next, 4000)
     return () => clearInterval(t)
   }, [next])
 
@@ -39,22 +41,22 @@ export default function Hero() {
     <section className="pt-20">
       {/* Slides Section — 60vh, full width */}
       <div className="relative w-full h-[60vh] overflow-hidden">
-        <AnimatePresence>
+        <AnimatePresence mode="wait">
           <motion.div
             key={current}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.5 }}
             className="absolute inset-0"
           >
-            <Image
-              src={slides[current]}
-              alt="CrestWave Energy solar installation"
-              fill
-              className="object-cover"
-              priority
-              sizes="100vw"
+            <video
+              src={slidesVideos[current]}
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="absolute inset-0 w-full h-full object-cover"
             />
           </motion.div>
         </AnimatePresence>
@@ -99,7 +101,7 @@ export default function Hero() {
 
         {/* Dots */}
         <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex gap-2">
-          {slides.map((_, i) => (
+          {slidesVideos.map((_, i) => (
             <button
               key={i}
               onClick={() => setCurrent(i)}
