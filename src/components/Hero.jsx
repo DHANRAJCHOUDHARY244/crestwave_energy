@@ -175,7 +175,7 @@ export default function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.5}
-          className="mt-16 flex items-center justify-center gap-8 text-sm text-[#7E8B99]"
+          className="mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 sm:gap-8 text-sm text-[#7E8B99]"
         >
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#00C8F8]" />

@@ -129,8 +129,8 @@ function SliderSection({ heading, product, brands }) {
   return (
     <section className="py-24 overflow-hidden">
       <div className="mx-auto max-w-[1850px] pl-5 md:pl-10">
-        <div className="pr-5 md:pr-10 mb-14">
-          <h2 className="text-[clamp(36px,48px,90px)] leading-[0.95] tracking-[-0.055em] font-[500] text-white max-w-[1200px]">
+        <div className="pr-5 md:pr-10 mb-8 md:mb-14">
+          <h2 className="text-3xl sm:text-4xl md:text-[48px] leading-[0.95] tracking-[-0.055em] font-[500] text-white max-w-[1200px]">
             {heading}
           </h2>
         </div>
@@ -138,10 +138,10 @@ function SliderSection({ heading, product, brands }) {
         <div className="relative">
           <button
             onClick={() => scroll('left')}
-            className="absolute left-0 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute left-0 top-1/2 z-30 flex h-11 w-11 md:h-[72px] md:w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
             <svg
-              className="h-7 w-7 text-white"
+              className="h-5 w-5 md:h-7 md:w-7 text-white"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -156,10 +156,10 @@ function SliderSection({ heading, product, brands }) {
           </button>
           <button
             onClick={() => scroll('right')}
-            className="absolute right-5 top-1/2 z-30 flex h-[72px] w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
+            className="absolute right-5 top-1/2 z-30 flex h-11 w-11 md:h-[72px] md:w-[72px] -translate-y-1/2 items-center justify-center rounded-full bg-[#101A28]/95 backdrop-blur-md shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 hover:scale-105"
           >
             <svg
-              className="h-7 w-7 text-white"
+              className="h-5 w-5 md:h-7 md:w-7 text-white"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -175,7 +175,7 @@ function SliderSection({ heading, product, brands }) {
 
           <div
             ref={scrollRef}
-            className="flex gap-8 overflow-x-auto scrollbar-hide scroll-smooth pr-10"
+            className="flex gap-4 md:gap-8 overflow-x-auto scrollbar-hide scroll-smooth pr-10"
           >
             {brands.map((brand, i) => (
               <motion.div
@@ -184,7 +184,7 @@ function SliderSection({ heading, product, brands }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: i * 0.06 }}
-                className="group relative shrink-0 w-[92vw] md:w-[420px] rounded-[20px] overflow-hidden cursor-pointer transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_24px_48px_rgba(0,200,248,0.15)]"
+                className="group relative shrink-0 w-[85vw] sm:w-[420px] rounded-[20px] overflow-hidden cursor-pointer transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_24px_48px_rgba(0,200,248,0.15)]"
                 onMouseEnter={(e) => {
                   const v = e.currentTarget.querySelector('video')
                   if (v) v.play()
