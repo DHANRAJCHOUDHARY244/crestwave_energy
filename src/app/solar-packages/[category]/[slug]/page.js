@@ -235,7 +235,7 @@ export default async function PackagePage({ params }) {
               },
               {
                 title: 'Full Installation',
-                desc: 'CEC-accredited installation with 5 year workmanship warranty',
+                desc: 'SAA-accredited installation with 5 year workmanship warranty',
               },
               {
                 title: 'Grid Connection',

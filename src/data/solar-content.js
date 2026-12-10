@@ -47,11 +47,11 @@ export const solarPanelsHub = {
     {
       kicker: 'Installation',
       heading: 'Professional Installation, Done Right',
-      body: 'All our installers are CEC-accredited and fully insured. Most residential installations are completed in a single day with minimal disruption. We handle everything — site assessment, custom system design, installation, grid connection, and meter reconfiguration. Plus a 5-year workmanship warranty for complete peace of mind.',
+      body: 'All our installers are SAA-accredited and fully insured. Most residential installations are completed in a single day with minimal disruption. We handle everything — site assessment, custom system design, installation, grid connection, and meter reconfiguration. Plus a 5-year workmanship warranty for complete peace of mind.',
       image:
         'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
       bullets: [
-        'CEC-accredited, fully insured installation team',
+        'SAA-accredited, fully insured installation team',
         'Most residential installs completed in one day',
         'Full service: design, install, grid connection',
         '5-year workmanship warranty included',
@@ -211,13 +211,13 @@ export const solarInstallation = {
     {
       kicker: 'Process',
       heading: 'Our 5-Step Installation Process',
-      body: 'We handle everything from initial assessment to grid connection. Our CEC-accredited installers follow a rigorous process: site inspection and roof assessment, custom system design, installation (typically 1 day), electrical connection and meter upgrade, and final commissioning with performance verification.',
+      body: 'We handle everything from initial assessment to grid connection. Our SAA-accredited installers follow a rigorous process: site inspection and roof assessment, custom system design, installation (typically 1 day), electrical connection and meter upgrade, and final commissioning with performance verification.',
       image:
         'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
       bullets: [
         'Free site assessment and shading analysis',
         'Custom system design based on your roof and usage',
-        'Professional installation by CEC-accredited team',
+        'Professional installation by SAA-accredited team',
         'Grid connection and meter configuration handled',
       ],
     },
@@ -592,7 +592,7 @@ export const batteryInstallation = {
   tag: 'Installation',
   title: 'Battery Installation',
   description:
-    'Professional battery installation by CEC-accredited electricians. Safe, compliant, and typically completed in half a day.',
+    'Professional battery installation by SAA-accredited electricians. Safe, compliant, and typically completed in half a day.',
   sections: [
     {
       kicker: 'Process',
@@ -910,7 +910,7 @@ export const hybridInverters = makeInverter(
 export const inverterInstallation = makeInverter(
   'Installation',
   'Inverter Installation',
-  'Professional inverter installation and replacement by CEC-accredited electricians.',
+  'Professional inverter installation and replacement by SAA-accredited electricians.',
   'Inverter installation typically takes 2-4 hours and includes mounting (garage wall preferred), DC isolator installation, AC connection to your switchboard, CT meter installation for consumption monitoring, and WiFi/app configuration.',
   'Replace your old inverter with a modern unit and see immediate gains: higher efficiency, per-panel monitoring, and battery readiness. We handle removal and recycling of your old inverter.',
   [
@@ -1032,7 +1032,7 @@ export const localInstallers = {
   tag: 'Installers',
   title: 'Local Solar Installers',
   description:
-    "Connect with trusted, CEC-accredited solar installers in your area. Local experts who know your region's requirements.",
+    "Connect with trusted, SAA-accredited solar installers in your area. Local experts who know your region's requirements.",
   sections: [
     {
       kicker: 'Why Local',
@@ -1050,11 +1050,11 @@ export const localInstallers = {
     {
       kicker: 'CrestWave Energy',
       heading: 'Our Installation Network',
-      body: 'CrestWave Energy works with a vetted network of CEC-accredited installers across Australia. Every installer in our network has passed our quality audit: verified credentials, insurance, workmanship history, and customer satisfaction ratings. You get local expertise backed by CrestWave Energy quality assurance.',
+      body: 'CrestWave Energy works with a vetted network of SAA-accredited installers across Australia. Every installer in our network has passed our quality audit: verified credentials, insurance, workmanship history, and customer satisfaction ratings. You get local expertise backed by CrestWave Energy quality assurance.',
       image:
         'https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80',
       bullets: [
-        'All installers CEC-accredited and fully insured',
+        'All installers SAA-accredited and fully insured',
         'Vetted for quality, reliability, and customer satisfaction',
         "Backed by CrestWave Energy's quality guarantee",
         'Coverage across all Australian states and territories',
@@ -1064,7 +1064,7 @@ export const localInstallers = {
   faqs: [
     {
       q: 'How do I know an installer is qualified?',
-      a: 'Look for CEC (Clean Energy Council) accreditation. All CrestWave Energy installers are CEC-accredited and we verify credentials before onboarding.',
+      a: 'Look for SAA (Solar Accreditation Australia) accreditation. All CrestWave Energy installers are SAA-accredited and we verify credentials before onboarding.',
     },
     {
       q: 'Should I get multiple quotes?',
@@ -1072,7 +1072,7 @@ export const localInstallers = {
     },
     {
       q: 'What questions should I ask an installer?',
-      a: 'Ask about CEC accreditation, years in business, recent local installations, warranty terms, and whether they handle grid connection paperwork.',
+      a: 'Ask about SAA accreditation, years in business, recent local installations, warranty terms, and whether they handle grid connection paperwork.',
     },
   ],
   cta: {
@@ -1086,17 +1086,17 @@ export const localInstallers = {
 export const certifiedInstallers = makeInverter(
   'Certified',
   'Certified Solar Installers',
-  "Only work with CEC-accredited professionals. Here's what certification means and why it matters.",
-  "CEC (Clean Energy Council) accreditation is Australia's solar industry standard. Accredited installers have completed rigorous training on electrical safety, system design, and Australian Standards. Only CEC-accredited installations qualify for government STC rebates.",
-  'CrestWave Energy only works with CEC-accredited installers. We verify accreditation status, insurance, and workmanship history before adding any installer to our network. Your system is installed to the highest standard, every time.',
+  "Only work with SAA-accredited professionals. Here's what certification means and why it matters.",
+  "SAA (Solar Accreditation Australia) accreditation is Australia's solar industry standard. Accredited installers have completed rigorous training on electrical safety, system design, and Australian Standards. Only SAA-accredited installations qualify for government STC rebates.",
+  'CrestWave Energy only works with SAA-accredited installers. We verify accreditation status, insurance, and workmanship history before adding any installer to our network. Your system is installed to the highest standard, every time.',
   [
-    'CEC accreditation = government-approved training',
+    'SAA accreditation = government-approved training',
     'Required for STC rebate eligibility',
     'Covers electrical safety and system design',
     'Renewed regularly with ongoing education',
   ],
   [
-    'All CrestWave Energy installers are CEC-accredited',
+    'All CrestWave Energy installers are SAA-accredited',
     'We verify credentials and insurance before onboarding',
     'Quality audits on completed installations',
     'Full compliance with Australian Standards',

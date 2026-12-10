@@ -6,7 +6,7 @@ import AnimatedCard from "@/components/AnimatedCard";
 export const metadata = {
   title: "About — CrestWave Energy Solar Victoria",
   description:
-    "CrestWave Energy is Victoria's trusted solar and energy solutions provider. CEC approved installers with 25-year warranties.",
+    "CrestWave Energy is Victoria's trusted solar and energy solutions provider. Solar Accreditation Australia (SAA) accredited installers with 25-year warranties.",
 };
 
 const values = [
@@ -42,7 +42,7 @@ export default function AboutPage() {
       <PageHero
         tag="About Us"
         title="Victoria's Trusted Solar Partner"
-        description="Since 2015, CrestWave Energy has helped thousands of Victorian households and businesses switch to clean, affordable energy."
+        description="CrestWave Energy has helped thousands of Victorian households and businesses switch to clean, affordable energy."
       />
 
       <section className="py-20 bg-white">
@@ -55,11 +55,10 @@ export default function AboutPage() {
               <p className="text-base text-[#B8C4D4] leading-relaxed mb-4">
                 At CrestWave Energy, we believe everyone deserves access to clean,
                 affordable energy. Our mission is to make the transition to
-                solar simple, transparent, and rewarding for every Victorian
-                household.
+                solar simple, transparent.
               </p>
               <p className="text-base text-[#B8C4D4] leading-relaxed">
-                We are a team of CEC-accredited installers, energy consultants,
+                We are a team of Solar Accreditation Australia (SAA) accredited installers, energy consultants,
                 and sustainability advocates. From your initial consultation
                 through to installation and ongoing support, we&apos;re with you
                 every step of the way.
@@ -68,9 +67,6 @@ export default function AboutPage() {
             <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#08121E]/50 to-[#08121E]/20 border border-[#2A3A4C] flex items-center justify-center">
               <div className="text-center">
                 <div className="text-6xl mb-4">⚡</div>
-                <div className="text-sm text-[#7E8B99]">
-                  Powering Victoria since 2015
-                </div>
               </div>
             </div>
           </div>

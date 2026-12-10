@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: 'Why choose CrestWave Energy?',
     answer:
-      'CrestWave Energy delivers premium-quality products, CEC-compliant installations, competitive pricing, government rebate assistance, and excellent after-sales support to help customers reduce electricity costs.',
+      'CrestWave Energy delivers premium-quality products, Solar Accreditation Australia (SAA) accredited installations, competitive pricing, government rebate assistance, and excellent after-sales support to help customers reduce electricity costs.',
   },
   {
     question: 'Is solar worth it in Australia?',
@@ -93,11 +93,6 @@ export const faqs = [
     question: 'Does CrestWave Energy help with government rebates?',
     answer:
       'Yes. CrestWave Energy assists eligible customers in applying for available Federal, ACT, NSW, and Victorian solar and battery rebate programs wherever applicable.',
-  },
-  {
-    question: 'Do you offer finance options?',
-    answer:
-      'Yes. Flexible finance options may be available for eligible customers, making it easier to install solar and battery systems with affordable repayment plans.',
   },
   {
     question: 'What warranty do you provide?',

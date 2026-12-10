@@ -41,7 +41,7 @@ export default function AboutUsPage() {
                 We believe everyone deserves access to clean, affordable energy. Our mission is to make solar simple, transparent, and rewarding.
               </p>
               <p className="text-[#B8C4D4] leading-relaxed">
-                CEC-accredited installers, energy consultants, and sustainability advocates — with you every step of the way.
+                Solar Accreditation Australia (SAA) accredited installers, energy consultants, and sustainability advocates — with you every step of the way.
               </p>
             </div>
             <div className="rounded-2xl border border-[#2A3A4C] bg-[#101A28] p-8">

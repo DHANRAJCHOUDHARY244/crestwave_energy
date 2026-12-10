@@ -10,7 +10,6 @@ import {
   Phone,
   ArrowRight,
   PiggyBank,
-  CreditCard,
   Wrench,
   Sun,
   Battery,
@@ -33,7 +32,6 @@ import CTASection from '@/components/CTASection'
 
 const categoryIcons = {
   'Government Rebates & Incentives': PiggyBank,
-  'Finance & Payment': CreditCard,
   'Installation Process': Wrench,
   'Solar Panels': Sun,
   'Solar Batteries': Battery,
@@ -64,18 +62,6 @@ const sections = [
       'Eligibility Criteria',
       'Claim Process',
       'Required Documents',
-    ],
-  },
-  {
-    id: 'finance',
-    title: 'Finance & Payment',
-    items: [
-      'Interest-Free Finance',
-      'Buy Now Pay Later',
-      'Green Loans',
-      'Payment Options',
-      'Deposit Required?',
-      'Commercial Finance',
     ],
   },
   {
@@ -235,7 +221,7 @@ const sections = [
     title: 'Trust & Compliance',
     items: [
       'Why Choose Crestwave Energy?',
-      'CEC Accredited Installers',
+      'SAA Accredited Installers',
       'Australian Standards',
       'Public Liability Insurance',
       'Licensed Electricians',
@@ -455,7 +441,7 @@ export default function RebatePage() {
               Still Have Questions?
             </h2>
             <p className="text-[#7E8B99] max-w-lg mx-auto mb-8">
-              Our team of CEC-accredited experts is ready to help you navigate
+              Our team of SAA-accredited experts is ready to help you navigate
               rebates, choose the right system, and get the best value.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
